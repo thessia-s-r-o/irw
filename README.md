@@ -1,3 +1,7 @@
+---
+description: Secure sandbox, updates and licensing for Windows applications
+---
+
 # Tevura
 
 _Immutable Runtime Warden_
@@ -20,12 +24,13 @@ Tevura takes over the plumbing most vendors end up building themselves, so your 
 
 ## Links
 
-|               |                                                                                         |
-| ------------- | --------------------------------------------------------------------------------------- |
-| Documentation | [Tevura Knowledge Base](https://thessia.gitbook.io/tevura/tevura-knowledge-base)        |
-| Source        | [github.com/thessia-s-r-o/tevura](https://github.com/thessia-s-r-o/tevura)              |
-| License       | [Mozilla Public License 2.0](https://github.com/thessia-s-r-o/tevura/blob/main/LICENSE) |
-| Download      | [Releases](https://github.com/thessia-s-r-o/tevura/releases)                            |
+|               |                                                                                                                                                                                                                                                                 |
+| ------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Documentation | [![Tevura Knowledge Base](https://img.shields.io/badge/Tevura%20Knowledge%20Base-3D74E8?logo=gitbook\&logoColor=white)](https://thessia.gitbook.io/tevura/kb/)                                                                                                  |
+| Source        | [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github\&logoColor=white)](https://github.com/thessia-s-r-o/tevura)                                                                                                                                   |
+| License       | [![License: MPL 2.0](https://img.shields.io/badge/License-MPL--2.0-3D74E8)](https://github.com/thessia-s-r-o/tevura/blob/main/LICENSE)                                                                                                                          |
+| Download      | [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github\&logoColor=white)](https://github.com/thessia-s-r-o/tevura/releases) [![NuGet](https://img.shields.io/badge/NuGet-004880?logo=nuget\&logoColor=white)](https://www.nuget.org/packages/Tevura) |
+| SDK           | [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github\&logoColor=white)](https://github.com/thessia-s-r-o/tevura) [![NuGet](https://img.shields.io/badge/NuGet-004880?logo=nuget\&logoColor=white)](https://www.nuget.org/packages/Tevura)          |
 
 ## Who it's for
 
