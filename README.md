@@ -26,11 +26,11 @@ Tevura takes over the plumbing most vendors end up building themselves, so your 
 
 |               |                                                                                                                                                                                    |
 | ------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Documentation | [![Tevura Knowledge Base](.gitbook/assets/tevura-kb-badge.svg)](https://thessia.gitbook.io/tevura/kb/)                                                                             |
-| Source        | [![GitHub](.gitbook/assets/github-badge.svg)](https://github.com/thessia-s-r-o/tevura)                                                                                             |
-| License       | [![License: MPL 2.0](https://img.shields.io/badge/License-MPL--2.0-3D74E8)](https://github.com/thessia-s-r-o/tevura/blob/main/LICENSE)                                             |
-| Download      | [![GitHub](.gitbook/assets/github-badge.svg)](https://github.com/thessia-s-r-o/tevura/releases) [![NuGet](.gitbook/assets/nuget-badge.svg)](https://www.nuget.org/packages/Tevura) |
-| SDK           | [![GitHub](.gitbook/assets/github-badge.svg)](https://github.com/thessia-s-r-o/tevura) [![NuGet](.gitbook/assets/nuget-badge.svg)](https://www.nuget.org/packages/Tevura)          |
+| Documentation | [![Tevura Knowledge Base](.gitbook/assets/tevura-kb-badge.png)](https://thessia.gitbook.io/tevura/kb/)                                                                             |
+| Source        | [![GitHub](.gitbook/assets/github-badge.png)](https://github.com/thessia-s-r-o/tevura)                                                                                             |
+| License       | [![License: MPL 2.0](.gitbook/assets/license-badge.png)](https://github.com/thessia-s-r-o/tevura/blob/main/LICENSE)                                                                |
+| Download      | [![GitHub](.gitbook/assets/github-badge.png)](https://github.com/thessia-s-r-o/tevura/releases) [![NuGet](.gitbook/assets/nuget-badge.png)](https://www.nuget.org/packages/Tevura) |
+| SDK           | [![GitHub](.gitbook/assets/github-badge.png)](https://github.com/thessia-s-r-o/tevura) [![NuGet](.gitbook/assets/nuget-badge.png)](https://www.nuget.org/packages/Tevura)          |
 
 ## Who it's for
 
