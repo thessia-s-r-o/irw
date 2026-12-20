@@ -18,7 +18,7 @@ Tevura runs desktop applications and background services in an isolated, signed 
 
 Tevura takes over the plumbing most vendors end up building themselves, so your team can focus on the product, not on infrastructure.
 
-* **Security by nature** – every app runs sandboxed with its own virtual account, a restricted SID, Job Object limits and WFP network rules, confined to exactly what its manifest declares.
+* **Security by design** – every app runs sandboxed with its own virtual account, a restricted SID, Job Object limits and WFP network rules, confined to exactly what its manifest declares.
 * **Native network filtering** – per-app network rules enforced by Windows' own filtering platform, under each app's own identity. Default deny outbound, only what the manifest allows gets through.
 * **Tamper-proof runtime** – apps run from a signed, read-only image. Every block is checked against a dm-verity style Merkle tree as it is read, so a single changed byte stops the app.
 * **Seamless development** – bring your existing service in with a one-line change to its startup code. No bespoke updater, license server or installer to build.
