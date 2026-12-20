@@ -24,13 +24,13 @@ Tevura takes over the plumbing most vendors end up building themselves, so your 
 
 ## Links
 
-|               |                                                                                                                                                                                    |
-| ------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Documentation | [![Tevura Knowledge Base](.gitbook/assets/tevura-kb-badge.png)](https://thessia.gitbook.io/tevura/kb/)                                                                             |
-| Source        | [![GitHub](.gitbook/assets/github-badge.png)](https://github.com/thessia-s-r-o/tevura)                                                                                             |
-| License       | [![License: MPL 2.0](.gitbook/assets/license-badge.png)](https://github.com/thessia-s-r-o/tevura/blob/main/LICENSE)                                                                |
-| Download      | [![GitHub](.gitbook/assets/github-badge.png)](https://github.com/thessia-s-r-o/tevura/releases) [![NuGet](.gitbook/assets/nuget-badge.png)](https://www.nuget.org/packages/Tevura) |
-| SDK           | [![GitHub](.gitbook/assets/github-badge.png)](https://github.com/thessia-s-r-o/tevura) [![NuGet](.gitbook/assets/nuget-badge.png)](https://www.nuget.org/packages/Tevura)          |
+|               |                                                                                                                           |
+| ------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Documentation |                                                                                                                           |
+| Source        |                                                                                                                           |
+| License       | [![License: MPL 2.0](<.gitbook/assets/license-badge (1).png>)](https://github.com/thessia-s-r-o/tevura/blob/main/LICENSE) |
+| Download      |                                                                                                                           |
+| SDK           |                                                                                                                           |
 
 ## Who it's for
 
