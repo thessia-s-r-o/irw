@@ -20,7 +20,7 @@ Tevura takes over the plumbing most vendors end up building themselves, so your 
 
 * **Security by nature** – every app runs sandboxed with its own virtual account, a restricted SID, Job Object limits and WFP network rules, confined to exactly what its manifest declares.
 * **Native network filtering** – per-app network rules enforced by Windows' own filtering platform, under each app's own identity. Default deny outbound, only what the manifest allows gets through.
-* **Integrity you can trust** – each install pins its own signing certificate. Rotating it only works through an update signed with the old certificate, checked against the revocation list first. No silent downgrades – rolling back means reinstalling a signed version.
+* **Tamper-proof runtime** – apps run from a signed, read-only image. Every block is checked against a dm-verity style Merkle tree as it is read, so a single changed byte stops the app.
 * **Seamless development** – bring your existing service in with a one-line change to its startup code. No bespoke updater, license server or installer to build.
 * **Easy deployments** – ship one signed image, installed through MSI and ready for Intune. Same artifact, same install, on every machine.
 * **Updates on your terms** – bring your own signing root and your own on-premise update source, or use ours. Either way, every update is verified before it's installed.
