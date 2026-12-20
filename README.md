@@ -1,7 +1,3 @@
----
-description: Secure sandbox, updates and licensing for Windows applications
----
-
 # Tevura
 
 _Immutable Runtime Warden_
