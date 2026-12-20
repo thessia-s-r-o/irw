@@ -26,6 +26,7 @@ Tevura takes over the plumbing most vendors end up building themselves, so your 
 * **Updates on your terms** – bring your own signing root and your own on-premise update source, or use ours. Either way, every update is verified before it's installed.
 * **Built-in licensing** – activation and renewal are handled for you. One less system to write and operate.
 * **Audit-ready telemetry** – every sandboxed app reports to EDR/XDR out of the box. No extra instrumentation work.
+* **Safe AI access, built in** – one line of code makes a function available to AI. The signed manifest decides what AI may read, what needs care and what can change data, so nothing gets exposed by mistake.
 
 ## Links
 
