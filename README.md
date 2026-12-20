@@ -10,6 +10,10 @@ _Immutable Runtime Warden_
 
 Tevura runs desktop applications and background services in an isolated, signed sandbox: every application starts from an immutable, verified image, shares read-only runtimes, and may only do what its manifest declares.
 
+* 🚫 **No ads** – not now, not ever.
+* 🔒 **No telemetry** – nothing goes to us. Period.
+* 📴 **No call home** – no activation checks, no device registration with us.
+
 ## Highlights
 
 Tevura takes over the plumbing most vendors end up building themselves, so your team can focus on the product, not on infrastructure.
