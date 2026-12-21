@@ -34,7 +34,7 @@ Yes, for free. You may package, sign, publish, license, sell and update software
 
 <summary>Can I run my own update source and licence server?</summary>
 
-Yes, for your own software. On your own servers, or on servers and storage you rent from a hosting or cloud provider (for example Amazon S3), as long as you operate it yourself.
+Yes, for your own software to your direct (first party) customers. On your own servers, or on servers and storage you rent from a hosting or cloud provider (for example Amazon S3), as long as you operate it yourself.
 
 </details>
 
