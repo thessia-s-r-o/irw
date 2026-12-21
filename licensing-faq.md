@@ -26,7 +26,7 @@ No. Anyone may install and run Tevura on any number of computers, for applicatio
 
 <summary>Can I publish, license and sell my own software with Tevura?</summary>
 
-Yes, for free. You may package, sign, publish, license, sell and update software that you or your affiliates develop, to your own customers too.
+Yes, for free. You may package, sign, publish, license, sell and update software that you or your affiliates develop, to your own customers too, directly or through resellers.
 
 </details>
 
@@ -34,7 +34,15 @@ Yes, for free. You may package, sign, publish, license, sell and update software
 
 <summary>Can I run my own update source and licence server?</summary>
 
-Yes, for your own software to your direct (first party) customers. On your own servers, or on servers and storage you rent from a hosting or cloud provider (for example Amazon S3), as long as you operate it yourself.
+Yes, for your own (first party) software, sold directly or through resellers. On your own servers, or on servers and storage you rent from a hosting or cloud provider (for example Amazon S3), as long as you operate it yourself.
+
+</details>
+
+<details>
+
+<summary>Can resellers and partners sell my software?</summary>
+
+Yes. Resellers, distributors and other partners may sell your Tevura software to their customers. They may not run update sources, licence servers or other Tevura infrastructure for software that is not their own. That stays with you as the publisher, or needs a commercial licence.
 
 </details>
 
