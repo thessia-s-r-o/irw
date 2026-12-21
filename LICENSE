@@ -19,7 +19,9 @@ Additional Use Grant: You may make production use of the Licensed Work,
                       (b) using the Licensed Work to package, sign, publish,
                           distribute, license, sell and update software that
                           you or your Affiliates develop ("First-Party
-                          Software"), to your own customers included;
+                          Software"), to your own customers included,
+                          directly or through resellers, distributors and
+                          other partners;
                       (c) operating update sources, licence servers and other
                           infrastructure for your own First-Party Software,
                           on your own computers or on servers and storage you
@@ -41,6 +43,10 @@ Additional Use Grant: You may make production use of the Licensed Work,
                       (5) any other infrastructure that lets third parties
                           distribute, license, sell or update their software
                           by means of the Licensed Work.
+                      This applies to resellers, distributors and other
+                      partners too: they may sell First-Party Software of a
+                      publisher, but may not operate the infrastructure
+                      listed above for software that is not their own.
                       These uses require a commercial licence from Thessia.
 
                       "Affiliate" means an entity that controls, is
