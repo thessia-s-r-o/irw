@@ -1,0 +1,63 @@
+---
+description: What the Tevura licence allows, in plain words
+---
+
+# Licensing FAQ
+
+Tevura is source available under the Business Source License 1.1 (BSL) with an Additional Use Grant. This page explains in plain words what that means. If anything here differs from the [LICENSE](https://github.com/thessia-s-r-o/tevura?tab=License-1-ov-file), the LICENSE applies.
+
+## Can I use Tevura for free?
+
+Yes. Production use is free. The one thing the free licence does not allow is running infrastructure for other people's software (see below).
+
+## I only use applications that run on Tevura. Do I need a licence?
+
+No. Anyone may install and run Tevura on any number of computers, for applications from any publisher.
+
+## Can I publish, license and sell my own software with Tevura?
+
+Yes, for free. You may package, sign, publish, license, sell and update software that you or your affiliates develop, to your own customers too.
+
+## Can I run my own update source and licence server?
+
+Yes, for your own software. On your own servers, or on servers and storage you rent from a hosting or cloud provider (for example Amazon S3), as long as you operate it yourself.
+
+## What is not allowed?
+
+Building infrastructure around Tevura for other people's software. Without a commercial licence you may not offer third parties, for software that is not yours:
+
+* update or download sources, or the distribution of images and updates
+* licence issuing, activation or renewal
+* signing, packaging or image building
+* payment, billing or sales
+* any other infrastructure that lets others distribute, license, sell or update their software with Tevura
+
+This holds whether it is a cloud service, SaaS, a managed or hosted service, a marketplace or a store, or part of another product. It also applies to a modified Tevura and to a substantial part of its functionality.
+
+## I am an IT service provider. Can I run Tevura infrastructure for my clients?
+
+You may install Tevura on your clients' computers so they can run their applications. Running update sources, licence servers or other Tevura infrastructure for your clients' software is a service for third parties and needs a commercial licence. Your clients can run their own, on rented servers too.
+
+## Can I build my own SaaS or marketplace on Tevura?
+
+Only with a commercial licence from Thessia.
+
+## Is Tevura open source?
+
+Not yet. BSL is not an OSI approved open source licence, so we call Tevura source available. You can read, change and redistribute the code under the licence terms.
+
+## When does a version become open source?
+
+Each version becomes MPL-2.0 four years after it is published. Version 1.0.0 four years after 1.0.0 was published, version 1.1.0 four years after 1.1.0 was published.
+
+## What licence do the SDKs have?
+
+MPL-2.0. You can link them into closed applications. Only changes to the SDK files themselves must be published.
+
+## What does Tevura Cloud cost?
+
+Developers who sell through Tevura Cloud pay a 5 % royalty and Stripe's payment fees. These are the terms of the cloud, not of the code licence. Using Tevura without the cloud costs nothing.
+
+## How do I get a commercial licence?
+
+Visit [tevura.org](https://tevura.org).

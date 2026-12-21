@@ -34,7 +34,7 @@ Tevura takes over the plumbing most vendors end up building themselves, so your 
 | ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Documentation | [![Tevura Knowledge Base](.gitbook/assets/tevura-kb-badge.png)](https://thessia.gitbook.io/tevura/kb/)                                                                                                             |
 | Source        | [![GitHub](.gitbook/assets/github-badge.png)](https://github.com/thessia-s-r-o/tevura)                                                                                                                             |
-| License       | [![License: BSL 1.1](.gitbook/assets/license-badge-busl.png)](https://github.com/thessia-s-r-o/tevura/blob/main/LICENSE)                                                                                           |
+| License       | [![License: BSL 1.1](.gitbook/assets/license-badge-busl.png)](https://github.com/thessia-s-r-o/tevura?tab=License-1-ov-file) [Licensing FAQ](licensing-faq.md)                                                     |
 | Download      | [![GitHub](.gitbook/assets/github-badge.png)](https://github.com/thessia-s-r-o/tevura/releases) [![PowerShell Gallery](.gitbook/assets/psgallery-badge-v2.png)](https://www.powershellgallery.com/packages/Tevura) |
 | SDK           | [![GitHub](.gitbook/assets/github-badge.png)](https://github.com/thessia-s-r-o/tevura) [![NuGet](.gitbook/assets/nuget-badge.png)](https://www.nuget.org/packages/Tevura)                                          |
 
