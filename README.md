@@ -14,6 +14,12 @@ Tevura runs desktop applications and background services in an isolated, signed 
 * 🔒 **No telemetry** – nothing goes to us. Period.
 * 📴 **No call home** – no activation checks, no device registration with us.
 
+## Who it's for
+
+* **ISVs and software houses** (for example ERP vendors) that need a unified, secure way to update and license their products.
+* **Internal enterprise development teams** (for example banks) that need their own signing root, on-premise distribution, and audit/compliance fit.
+* **DevOps teams** _(draft – wording tbd)_ standardizing how internal Windows apps and services are packaged, updated and monitored.
+
 ## Highlights
 
 Tevura takes over the plumbing most vendors end up building themselves, so your team can focus on the product, not on infrastructure.
@@ -32,23 +38,10 @@ Tevura takes over the plumbing most vendors end up building themselves, so your 
 
 ## Links
 
-|               |                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| ------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Documentation | [![Tevura Knowledge Base](.gitbook/assets/kb-badge-md.png)](https://thessia.gitbook.io/tevura/kb/)                                                                                                                                                                                                                                                                                                                               |
-| Source        | [![GitHub](.gitbook/assets/github-badge-md.png)](https://github.com/thessia-s-r-o/tevura)                                                                                                                                                                                                                                                                                                                                        |
-| License       | <p><a href="https://github.com/thessia-s-r-o/tevura?tab=License-1-ov-file"><img src=".gitbook/assets/license-badge-md.png" alt="License: BSL 1.1"></a><br><br><a href="licensing-faq.md"><img src=".gitbook/assets/licfaq-badge-md.png" alt="Licensing FAQ"></a></p>                                                                                                                                                             |
-| Download      | <p><a href="https://github.com/thessia-s-r-o/tevura/releases"><img src=".gitbook/assets/github-badge-md.png" alt="GitHub"></a><br><br><a href="https://apps.microsoft.com/search?query=Tevura"><img src=".gitbook/assets/msstore-badge-md.png" alt="Microsoft Store"></a><br><br><a href="https://www.powershellgallery.com/packages/Tevura"><img src=".gitbook/assets/psgallery-badge-md.png" alt="PowerShell Gallery"></a></p> |
-| SDK           | <p><a href="https://github.com/thessia-s-r-o/tevura"><img src=".gitbook/assets/github-badge-md.png" alt="GitHub"></a><br><br><a href="https://www.nuget.org/packages/Tevura"><img src=".gitbook/assets/nuget-badge-md.png" alt="NuGet"></a></p>                                                                                                                                                                                  |
-
-## Who it's for
-
-* **ISVs and software houses** (for example ERP vendors) that need a unified, secure way to update and license their products.
-* **Internal enterprise development teams** (for example banks) that need their own signing root, on-premise distribution, and audit/compliance fit.
-* **DevOps teams** _(draft – wording tbd)_ standardizing how internal Windows apps and services are packaged, updated and monitored.
-
-## Available SDKs
-
-* Rust
-* .NET
-* Python
-* Java
+|                                                                                                |                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| ---------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Documentation**                                                                              | [![Tevura Knowledge Base](.gitbook/assets/kb-badge-md.png)](https://thessia.gitbook.io/tevura/kb/)                                                                                                                                                                                                                                                                                                                               |
+| **Source**                                                                                     | [![GitHub](.gitbook/assets/github-badge-md.png)](https://github.com/thessia-s-r-o/tevura)                                                                                                                                                                                                                                                                                                                                        |
+| **License**                                                                                    | <p><a href="https://github.com/thessia-s-r-o/tevura?tab=License-1-ov-file"><img src=".gitbook/assets/license-badge-md.png" alt="License: BSL 1.1"></a><br><br><a href="licensing-faq.md"><img src=".gitbook/assets/licfaq-badge-md.png" alt="Licensing FAQ"></a></p>                                                                                                                                                             |
+| **Download**                                                                                   | <p><a href="https://github.com/thessia-s-r-o/tevura/releases"><img src=".gitbook/assets/github-badge-md.png" alt="GitHub"></a><br><br><a href="https://apps.microsoft.com/search?query=Tevura"><img src=".gitbook/assets/msstore-badge-md.png" alt="Microsoft Store"></a><br><br><a href="https://www.powershellgallery.com/packages/Tevura"><img src=".gitbook/assets/psgallery-badge-md.png" alt="PowerShell Gallery"></a></p> |
+| <p><strong>SDK</strong><br></p><ul><li>Rust</li><li>.NET</li><li>Python</li><li>Java</li></ul> | <p><a href="https://github.com/thessia-s-r-o/tevura"><img src=".gitbook/assets/github-badge-md.png" alt="GitHub"></a><br><br><a href="https://www.nuget.org/packages/Tevura"><img src=".gitbook/assets/nuget-badge-md.png" alt="NuGet"></a></p>                                                                                                                                                                                  |
