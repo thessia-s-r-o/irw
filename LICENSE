@@ -10,18 +10,9 @@ Licensor:             Thessia s.r.o.
 Licensed Work:        Tevura. The Licensed Work is (c) 2026 Thessia s.r.o.
 
 Additional Use Grant: You may make production use of the Licensed Work,
-                      provided that you do not use it to offer a Software
-                      Distribution Service to third parties.
+                      except as stated under "Not permitted" below.
 
-                      A "Software Distribution Service" is an offering,
-                      hosted, managed or embedded in another product, that
-                      lets third parties package, sign, publish, distribute,
-                      license, sell or update software that they or anyone
-                      other than you and your Affiliates develop, by means of
-                      the Licensed Work or of a substantial part of its
-                      functionality.
-
-                      For clarity, production use includes:
+                      Permitted production use includes:
                       (a) installing and running the Licensed Work on any
                           number of computers to install, run, license and
                           update software from any publisher;
@@ -29,15 +20,31 @@ Additional Use Grant: You may make production use of the Licensed Work,
                           distribute, license, sell and update software that
                           you or your Affiliates develop ("First-Party
                           Software"), to your own customers included;
-                      (c) running update sources, licence servers and other
-                          infrastructure for your First-Party Software,
-                          yourself or through a provider acting for you.
+                      (c) operating update sources, licence servers and other
+                          infrastructure for your own First-Party Software,
+                          on your own computers or on servers and storage you
+                          rent from a hosting or cloud provider, as long as
+                          you operate it yourself.
+
+                      Not permitted: you may not use the Licensed Work, a
+                      modified version of it, or a substantial part of its
+                      functionality in production to provide any of the
+                      following to third parties for software that is not
+                      your First-Party Software, whether as a cloud service,
+                      SaaS, a managed or hosted service, a marketplace or
+                      store, or embedded in another product or service:
+                      (1) update or download sources, or the distribution of
+                          images or updates;
+                      (2) licence issuing, activation or renewal services;
+                      (3) signing, packaging or image building services;
+                      (4) payment, billing or sales services for software;
+                      (5) any other infrastructure that lets third parties
+                          distribute, license, sell or update their software
+                          by means of the Licensed Work.
+                      These uses require a commercial licence from Thessia.
 
                       "Affiliate" means an entity that controls, is
                       controlled by, or is under common control with you.
-
-                      Thessia offers commercial licences for uses outside
-                      this grant, a Software Distribution Service included.
 
 Change Date:          Four years from the date the Licensed Work is
                       published.
