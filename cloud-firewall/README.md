@@ -98,9 +98,6 @@ One file for each service, `lists/<id>.json`. There is none yet. The addresses b
 
 A list is refused when it contains private, local or multicast addresses, or a range wider than /12 for IPv4 or /28 for IPv6.
 
-## Making a change
+## Proposing a change
 
-1. Edit the entry in `manifest.json`, or the file in `lists/`. For a list, raise its `version` and set `checked`.
-2. Run `git fetch origin main` and `python3 cloud-firewall/manifest.py write`. It enters the lists into the manifest, raises `serial` and checks everything. It needs Python 3.11 or newer and nothing else.
-3. Open a pull request with a link to the provider's page.
-4. A maintainer signs the manifest in the pull request with `cloud-firewall/sign.sh` and the path of the key.
+Open a pull request with a link to the provider's page that states the change. We raise `serial` and sign the manifest before it is merged.
