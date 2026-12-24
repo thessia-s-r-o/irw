@@ -1,0 +1,29 @@
+name: Cloud firewall lists
+
+on:
+  pull_request:
+    paths: ["cloud-firewall/**", ".github/workflows/cloud-firewall.yml"]
+  push:
+    branches: [main]
+    paths: ["cloud-firewall/**", ".github/workflows/cloud-firewall.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Lists and manifest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      # Plain git: actions/checkout does not read a repository with SHA-256 objects.
+      - name: Get the files
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY"
+          git fetch -q --depth=1 origin "$GITHUB_SHA"
+          git checkout -q --detach FETCH_HEAD
+      - name: Test the check itself
+        run: python3 -m unittest discover cloud-firewall
+      - name: Check the lists and the manifest
+        run: python3 cloud-firewall/manifest.py check
