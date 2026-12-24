@@ -9,7 +9,7 @@ import manifest
 from files import Refused, parse_json
 from test_lists import example
 
-EMPTY = {"schema": 1, "serial": 4, "cache_hours": 24, "clouds": {}}
+EMPTY = {"schema": 1, "serial": 4, "ttl": "24h", "clouds": {}}
 
 
 class Manifest(unittest.TestCase):

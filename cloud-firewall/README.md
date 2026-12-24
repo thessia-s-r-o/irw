@@ -20,7 +20,7 @@ The entry `example-voice` is an example.
 {
   "schema": 1,
   "serial": 2,
-  "cache_hours": 24,
+  "ttl": "24h",
   "clouds": {
     "aws-s3": {
       "label": "Amazon S3",
@@ -28,7 +28,7 @@ The entry `example-voice` is an example.
       "format": "aws-ip-ranges",
       "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
       "issuers": ["amazon"],
-      "cache_hours": 1,
+      "ttl": "1h",
       "select": { "service": "S3" },
       "ports": [{ "protocol": "tcp", "ports": "443" }]
     },
@@ -52,7 +52,7 @@ The entry `example-voice` is an example.
 
 `serial` grows with every change, so an older manifest cannot replace a newer one.
 
-`cache_hours` says how long a computer uses what it has before it asks again, from 1 to 168. At the top it is for the manifest, in an entry for the provider's list. The copy is shared by all applications of the computer. When the server cannot be reached, Tevura goes on with the last copy it checked.
+`ttl` says how long a computer uses what it has before it asks again: minutes or hours, such as `30m`, `1h` or `24h`, from `5m` to `168h`. At the top it is for the manifest, in an entry for the provider's list. The copy is shared by all applications of the computer. When the server cannot be reached, Tevura goes on with the last copy it checked.
 
 | Key | Source | Meaning |
 |---|---|---|
@@ -63,7 +63,7 @@ The entry `example-voice` is an example.
 | `hosts` | `account` | The server of an account, `default` and one for each jurisdiction the provider has |
 | `version`, `sha256` | `tevura` | The version of the list and the hash of its exact bytes |
 
-An official list has no hash here because the provider changes it at any time. A list of ours has no `cache_hours`: it is downloaded again when its hash in the manifest changes.
+An official list has no hash here because the provider changes it at any time. A list of ours has no `ttl`: it is downloaded again when its hash in the manifest changes.
 
 ## A list of ours
 

@@ -13,7 +13,7 @@ ISSUERS = {
     "actalis", "amazon", "certum", "digicert", "globalsign", "godaddy", "google", "harica",
     "identrust", "letsencrypt", "microsoft", "sectigo", "sslcom",
 }  # fmt: skip
-CACHE_HOURS_MAX = 7 * 24
+TTL_MINUTES = range(5, 7 * 24 * 60 + 1)
 HOST = re.compile(r"\{account\}(\.[a-z0-9]([a-z0-9-]*[a-z0-9])?){2,}")
 
 
@@ -37,20 +37,22 @@ def check_cloud(name: str, cloud: object) -> None:
 
 def check_external(_: str, cloud: dict) -> None:
     """The provider's own list, read directly from the provider."""
-    keys = {"label", "source", "format", "url", "issuers", "cache_hours", "select", "ports"}
+    keys = {"label", "source", "format", "url", "issuers", "ttl", "select", "ports"}
     expect_keys(cloud, keys)
     check_select(cloud["format"], cloud["select"])
     check_url(cloud["url"])
     issuers = cloud["issuers"]
     if not isinstance(issuers, list) or not issuers or not set(map(str, issuers)) <= ISSUERS:
         raise Refused(f"issuers: not authorities Tevura knows: {issuers!r}")
-    check_cache_hours(cloud["cache_hours"])
+    check_ttl(cloud["ttl"])
     check_ports(cloud["ports"])
 
 
-def check_cache_hours(hours: object) -> None:
-    if not is_count(hours) or hours > CACHE_HOURS_MAX:
-        raise Refused(f"cache_hours: expected 1 to {CACHE_HOURS_MAX}: {hours!r}")
+def check_ttl(ttl: object) -> None:
+    """How long a copy is used before it is asked for again: minutes or hours, as 30m or 24h."""
+    written = re.fullmatch(r"([1-9][0-9]{0,4})([mh])", ttl) if isinstance(ttl, str) else None
+    if written is None or int(written[1]) * {"m": 1, "h": 60}[written[2]] not in TTL_MINUTES:
+        raise Refused(f"ttl: expected 5m to 168h: {ttl!r}")
 
 
 def check_select(form: object, select: object) -> None:

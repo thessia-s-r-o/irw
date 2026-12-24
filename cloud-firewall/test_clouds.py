@@ -39,8 +39,12 @@ class Clouds(unittest.TestCase):
             self.refused("not authorities", "aws-s3", issuers=issuers)
 
     def test_a_cache_that_never_or_always_expires_is_refused(self) -> None:
-        for hours in (0, 169, 1.5, "24", None):
-            self.refused("cache_hours", "aws-s3", cache_hours=hours)
+        for ttl in ("0m", "4m", "169h", "1.5h", "24", "24H", "1h30m", " 1h", "1h\n", 24, None):
+            self.refused("ttl", "aws-s3", ttl=ttl)
+
+    def test_the_shortest_and_the_longest_cache_pass(self) -> None:
+        for ttl in ("5m", "30m", "1h", "168h", "10080m"):
+            check_cloud("aws-s3", PUBLISHED["aws-s3"] | {"ttl": ttl})
 
     def test_a_host_without_the_account_is_refused(self) -> None:
         for host in ("r2.cloudflarestorage.com", "{account}.com", "x.{account}.example.com"):

@@ -13,7 +13,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from clouds import LISTS_URL, check_cache_hours, check_cloud
+from clouds import LISTS_URL, check_cloud, check_ttl
 from files import Refused, is_count, parse_json, read_json
 from lists import read_list
 
@@ -81,12 +81,12 @@ def refuse_unraised_version(name: str, before: dict, now: dict) -> None:
 
 def read_manifest(folder: Path) -> dict:
     manifest = read_json(folder / "manifest.json")
-    keys = {"schema", "serial", "cache_hours", "clouds"}
+    keys = {"schema", "serial", "ttl", "clouds"}
     if set(manifest) != keys or manifest["schema"] != SCHEMA:
         raise Refused("manifest.json: unknown shape")
     if not is_count(manifest["serial"]) or not isinstance(manifest["clouds"], dict):
         raise Refused("manifest.json: unknown shape")
-    check_cache_hours(manifest["cache_hours"])
+    check_ttl(manifest["ttl"])
     return manifest
 
 
