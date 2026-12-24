@@ -42,690 +42,709 @@
   },
   "clouds": {
     "amazon": {
-      "aws-api-gateway": {
-        "label": "Amazon API Gateway",
-        "hosts": {"default": ["{account}.execute-api.{region}.amazonaws.com"]},
-        "regions": [
-          "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
-          "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
-          "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6", "ap-southeast-7",
-          "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2", "eu-north-1", "eu-south-1",
-          "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3", "il-central-1", "me-central-1",
-          "me-south-1", "mx-central-1", "sa-east-1", "sa-west-1", "us-east-1", "us-east-2",
-          "us-west-1", "us-west-2"
-        ],
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "aws-appconfig": {
-        "label": "AWS AppConfig",
-        "hosts": {"default": ["appconfigdata.{region}.amazonaws.com"]},
-        "regions": [
-          "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
-          "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
-          "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6", "ap-southeast-7",
-          "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2", "eu-north-1", "eu-south-1",
-          "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3", "il-central-1", "me-central-1",
-          "me-south-1", "mx-central-1", "sa-east-1", "sa-west-1", "us-east-1", "us-east-2",
-          "us-west-1", "us-west-2"
-        ],
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "aws-bedrock": {
-        "label": "Amazon Bedrock",
-        "hosts": {"default": ["bedrock-runtime.{region}.amazonaws.com"]},
-        "regions": [
-          "af-south-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2", "ap-northeast-3",
-          "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2", "ap-southeast-3",
-          "ap-southeast-4", "ap-southeast-5", "ap-southeast-6", "ap-southeast-7", "ca-central-1",
-          "ca-west-1", "eu-central-1", "eu-central-2", "eu-north-1", "eu-south-1", "eu-south-2",
-          "eu-west-1", "eu-west-2", "eu-west-3", "il-central-1", "me-central-1", "me-south-1",
-          "mx-central-1", "sa-east-1", "us-east-1", "us-east-2", "us-west-1", "us-west-2"
-        ],
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "aws-bedrock-agents": {
-        "label": "Amazon Bedrock Agents",
-        "hosts": {"default": ["bedrock-agent-runtime.{region}.amazonaws.com"]},
-        "regions": [
-          "af-south-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2", "ap-northeast-3",
-          "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2", "ap-southeast-3",
-          "ap-southeast-4", "ap-southeast-5", "ap-southeast-6", "ap-southeast-7", "ca-central-1",
-          "ca-west-1", "eu-central-1", "eu-central-2", "eu-north-1", "eu-south-1", "eu-south-2",
-          "eu-west-1", "eu-west-2", "eu-west-3", "il-central-1", "mx-central-1", "sa-east-1",
-          "us-east-1", "us-east-2", "us-west-1", "us-west-2"
-        ],
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "aws-cloudwatch": {
-        "label": "Amazon CloudWatch",
-        "hosts": {"default": ["monitoring.{region}.amazonaws.com"]},
-        "regions": [
-          "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
-          "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
-          "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6", "ap-southeast-7",
-          "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2", "eu-north-1", "eu-south-1",
-          "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3", "il-central-1", "me-central-1",
-          "me-south-1", "mx-central-1", "sa-east-1", "sa-west-1", "us-east-1", "us-east-2",
-          "us-west-1", "us-west-2"
-        ],
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "aws-cloudwatch-logs": {
-        "label": "Amazon CloudWatch Logs",
-        "hosts": {"default": ["logs.{region}.amazonaws.com"]},
-        "regions": [
-          "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
-          "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
-          "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6", "ap-southeast-7",
-          "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2", "eu-north-1", "eu-south-1",
-          "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3", "il-central-1", "me-central-1",
-          "me-south-1", "mx-central-1", "sa-east-1", "sa-west-1", "us-east-1", "us-east-2",
-          "us-west-1", "us-west-2"
-        ],
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "aws-cognito": {
-        "label": "Amazon Cognito",
-        "hosts": {
-          "default": ["cognito-idp.{region}.amazonaws.com", "cognito-identity.{region}.amazonaws.com"]
+      "label": "Amazon",
+      "services": {
+        "aws-api-gateway": {
+          "label": "Amazon API Gateway",
+          "hosts": {"default": ["{account}.execute-api.{region}.amazonaws.com"]},
+          "regions": [
+            "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
+            "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
+            "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6",
+            "ap-southeast-7", "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2",
+            "eu-north-1", "eu-south-1", "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3",
+            "il-central-1", "me-central-1", "me-south-1", "mx-central-1", "sa-east-1", "sa-west-1",
+            "us-east-1", "us-east-2", "us-west-1", "us-west-2"
+          ],
+          "ports": [{"protocol": "tcp", "ports": "443"}]
         },
-        "regions": [
-          "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
-          "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
-          "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6", "ap-southeast-7",
-          "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2", "eu-north-1", "eu-south-1",
-          "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3", "il-central-1", "me-central-1",
-          "me-south-1", "mx-central-1", "sa-east-1", "us-east-1", "us-east-2", "us-west-1",
-          "us-west-2"
-        ],
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "aws-dynamodb": {
-        "label": "Amazon DynamoDB",
-        "addresses": {"list": "amazon", "select": {"service": "DYNAMODB"}, "opens": "service"},
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "aws-eventbridge": {
-        "label": "Amazon EventBridge",
-        "hosts": {"default": ["events.{region}.amazonaws.com"]},
-        "regions": [
-          "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
-          "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
-          "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6", "ap-southeast-7",
-          "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2", "eu-north-1", "eu-south-1",
-          "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3", "il-central-1", "me-central-1",
-          "me-south-1", "mx-central-1", "sa-east-1", "sa-west-1", "us-east-1", "us-east-2",
-          "us-west-1", "us-west-2"
-        ],
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "aws-firehose": {
-        "label": "Amazon Data Firehose",
-        "hosts": {"default": ["firehose.{region}.amazonaws.com"]},
-        "regions": [
-          "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
-          "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
-          "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6", "ap-southeast-7",
-          "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2", "eu-north-1", "eu-south-1",
-          "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3", "il-central-1", "me-central-1",
-          "me-south-1", "mx-central-1", "sa-east-1", "us-east-1", "us-east-2", "us-west-1",
-          "us-west-2"
-        ],
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "aws-iot-core": {
-        "label": "AWS IoT Core",
-        "hosts": {"default": ["{account}-ats.iot.{region}.amazonaws.com"]},
-        "regions": [
-          "ap-east-1", "ap-northeast-1", "ap-northeast-2", "ap-south-1", "ap-southeast-1",
-          "ap-southeast-2", "ap-southeast-5", "ca-central-1", "eu-central-1", "eu-north-1",
-          "eu-south-1", "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3", "il-central-1",
-          "me-central-1", "me-south-1", "sa-east-1", "us-east-1", "us-east-2", "us-west-1",
-          "us-west-2"
-        ],
-        "ports": [
-          {"protocol": "tcp", "ports": "443"},
-          {"protocol": "tcp", "ports": "8443"},
-          {"protocol": "tcp", "ports": "8883"}
-        ]
-      },
-      "aws-kinesis": {
-        "label": "Amazon Kinesis Data Streams",
-        "hosts": {"default": ["kinesis.{region}.amazonaws.com"]},
-        "regions": [
-          "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
-          "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
-          "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6", "ap-southeast-7",
-          "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2", "eu-north-1", "eu-south-1",
-          "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3", "il-central-1", "me-central-1",
-          "me-south-1", "mx-central-1", "sa-east-1", "sa-west-1", "us-east-1", "us-east-2",
-          "us-west-1", "us-west-2"
-        ],
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "aws-kms": {
-        "label": "AWS KMS",
-        "hosts": {"default": ["kms.{region}.amazonaws.com"]},
-        "regions": [
-          "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
-          "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
-          "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6", "ap-southeast-7",
-          "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2", "eu-north-1", "eu-south-1",
-          "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3", "il-central-1", "me-central-1",
-          "me-south-1", "mx-central-1", "sa-east-1", "sa-west-1", "us-east-1", "us-east-2",
-          "us-west-1", "us-west-2"
-        ],
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "aws-lambda": {
-        "label": "AWS Lambda",
-        "hosts": {"default": ["lambda.{region}.amazonaws.com"]},
-        "regions": [
-          "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
-          "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
-          "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6", "ap-southeast-7",
-          "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2", "eu-north-1", "eu-south-1",
-          "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3", "il-central-1", "me-central-1",
-          "me-south-1", "mx-central-1", "sa-east-1", "sa-west-1", "us-east-1", "us-east-2",
-          "us-west-1", "us-west-2"
-        ],
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "aws-polly": {
-        "label": "Amazon Polly",
-        "hosts": {"default": ["polly.{region}.amazonaws.com"]},
-        "regions": [
-          "af-south-1", "ap-east-1", "ap-northeast-1", "ap-northeast-2", "ap-northeast-3",
-          "ap-south-1", "ap-southeast-1", "ap-southeast-2", "ap-southeast-5", "ap-southeast-7",
-          "ca-central-1", "eu-central-1", "eu-central-2", "eu-north-1", "eu-south-2", "eu-west-1",
-          "eu-west-2", "eu-west-3", "me-south-1", "sa-east-1", "us-east-1", "us-east-2",
-          "us-west-1", "us-west-2"
-        ],
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "aws-rekognition": {
-        "label": "Amazon Rekognition",
-        "hosts": {"default": ["rekognition.{region}.amazonaws.com"]},
-        "regions": [
-          "ap-northeast-1", "ap-northeast-2", "ap-south-1", "ap-southeast-1", "ap-southeast-2",
-          "ap-southeast-5", "ap-southeast-7", "ca-central-1", "eu-central-1", "eu-south-2",
-          "eu-west-1", "eu-west-2", "il-central-1", "sa-east-1", "us-east-1", "us-east-2",
-          "us-west-1", "us-west-2"
-        ],
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "aws-s3": {
-        "label": "Amazon S3",
-        "addresses": {"list": "amazon", "select": {"service": "S3"}, "opens": "service"},
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "aws-secrets-manager": {
-        "label": "AWS Secrets Manager",
-        "hosts": {"default": ["secretsmanager.{region}.amazonaws.com"]},
-        "regions": [
-          "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
-          "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
-          "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6", "ap-southeast-7",
-          "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2", "eu-north-1", "eu-south-1",
-          "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3", "il-central-1", "me-central-1",
-          "me-south-1", "mx-central-1", "sa-east-1", "sa-west-1", "us-east-1", "us-east-2",
-          "us-west-1", "us-west-2"
-        ],
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "aws-ses": {
-        "label": "Amazon SES",
-        "hosts": {"default": ["email.{region}.amazonaws.com"]},
-        "regions": [
-          "af-south-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2", "ap-northeast-3",
-          "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2", "ap-southeast-3",
-          "ap-southeast-4", "ap-southeast-5", "ap-southeast-6", "ap-southeast-7", "ca-central-1",
-          "ca-west-1", "eu-central-1", "eu-central-2", "eu-north-1", "eu-south-1", "eu-south-2",
-          "eu-west-1", "eu-west-2", "eu-west-3", "il-central-1", "me-south-1", "mx-central-1",
-          "sa-east-1", "us-east-1", "us-east-2", "us-west-1", "us-west-2"
-        ],
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "aws-ses-smtp": {
-        "label": "Amazon SES SMTP",
-        "hosts": {"default": ["email-smtp.{region}.amazonaws.com"]},
-        "regions": [
-          "ap-northeast-1", "ap-northeast-2", "ap-northeast-3", "ap-south-1", "ap-southeast-1",
-          "ap-southeast-2", "ca-central-1", "eu-central-1", "eu-north-1", "eu-west-1", "eu-west-2",
-          "eu-west-3", "me-south-1", "sa-east-1", "us-east-1", "us-east-2", "us-west-1", "us-west-2"
-        ],
-        "ports": [
-          {"protocol": "tcp", "ports": "465"},
-          {"protocol": "tcp", "ports": "587"},
-          {"protocol": "tcp", "ports": "2465"},
-          {"protocol": "tcp", "ports": "2587"}
-        ]
-      },
-      "aws-sns": {
-        "label": "Amazon SNS",
-        "hosts": {"default": ["sns.{region}.amazonaws.com"]},
-        "regions": [
-          "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
-          "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
-          "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6", "ap-southeast-7",
-          "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2", "eu-north-1", "eu-south-1",
-          "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3", "il-central-1", "me-central-1",
-          "me-south-1", "mx-central-1", "sa-east-1", "sa-west-1", "us-east-1", "us-east-2",
-          "us-west-1", "us-west-2"
-        ],
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "aws-sqs": {
-        "label": "Amazon SQS",
-        "hosts": {"default": ["sqs.{region}.amazonaws.com"]},
-        "regions": [
-          "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
-          "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
-          "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6", "ap-southeast-7",
-          "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2", "eu-north-1", "eu-south-1",
-          "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3", "il-central-1", "me-central-1",
-          "me-south-1", "mx-central-1", "sa-east-1", "sa-west-1", "us-east-1", "us-east-2",
-          "us-west-1", "us-west-2"
-        ],
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "aws-step-functions": {
-        "label": "AWS Step Functions",
-        "hosts": {"default": ["states.{region}.amazonaws.com"]},
-        "regions": [
-          "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
-          "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
-          "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6", "ap-southeast-7",
-          "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2", "eu-north-1", "eu-south-1",
-          "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3", "il-central-1", "me-central-1",
-          "me-south-1", "mx-central-1", "sa-east-1", "sa-west-1", "us-east-1", "us-east-2",
-          "us-west-1", "us-west-2"
-        ],
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "aws-sts": {
-        "label": "AWS STS",
-        "hosts": {"default": ["sts.{region}.amazonaws.com"]},
-        "regions": [
-          "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
-          "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
-          "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6", "ap-southeast-7",
-          "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2", "eu-north-1", "eu-south-1",
-          "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3", "il-central-1", "me-central-1",
-          "me-south-1", "mx-central-1", "sa-east-1", "sa-west-1", "us-east-1", "us-east-2",
-          "us-west-1", "us-west-2"
-        ],
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "aws-systems-manager": {
-        "label": "AWS Systems Manager",
-        "hosts": {"default": ["ssm.{region}.amazonaws.com"]},
-        "regions": [
-          "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
-          "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
-          "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6", "ap-southeast-7",
-          "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2", "eu-north-1", "eu-south-1",
-          "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3", "il-central-1", "me-central-1",
-          "me-south-1", "mx-central-1", "sa-east-1", "sa-west-1", "us-east-1", "us-east-2",
-          "us-west-1", "us-west-2"
-        ],
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "aws-textract": {
-        "label": "Amazon Textract",
-        "hosts": {"default": ["textract.{region}.amazonaws.com"]},
-        "regions": [
-          "ap-northeast-1", "ap-northeast-2", "ap-south-1", "ap-southeast-1", "ap-southeast-2",
-          "ca-central-1", "eu-central-1", "eu-central-2", "eu-south-2", "eu-west-1", "eu-west-2",
-          "eu-west-3", "us-east-1", "us-east-2", "us-west-1", "us-west-2"
-        ],
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "aws-transcribe": {
-        "label": "Amazon Transcribe",
-        "hosts": {"default": ["transcribe.{region}.amazonaws.com"]},
-        "regions": [
-          "af-south-1", "ap-east-1", "ap-northeast-1", "ap-northeast-2", "ap-south-1",
-          "ap-southeast-1", "ap-southeast-2", "ca-central-1", "eu-central-1", "eu-central-2",
-          "eu-north-1", "eu-west-1", "eu-west-2", "eu-west-3", "me-south-1", "sa-east-1",
-          "us-east-1", "us-east-2", "us-west-1", "us-west-2"
-        ],
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "aws-transcribe-streaming": {
-        "label": "Amazon Transcribe streaming",
-        "hosts": {"default": ["transcribestreaming.{region}.amazonaws.com"]},
-        "regions": [
-          "af-south-1", "ap-northeast-1", "ap-northeast-2", "ap-south-1", "ap-southeast-1",
-          "ap-southeast-2", "ap-southeast-5", "ap-southeast-7", "ca-central-1", "eu-central-1",
-          "eu-central-2", "eu-west-1", "eu-west-2", "mx-central-1", "sa-east-1", "us-east-1",
-          "us-east-2", "us-west-2"
-        ],
-        "ports": [{"protocol": "tcp", "ports": "443"}, {"protocol": "tcp", "ports": "8443"}]
-      },
-      "aws-transfer-family": {
-        "label": "AWS Transfer Family",
-        "hosts": {"default": ["{account}.server.transfer.{region}.amazonaws.com"]},
-        "regions": [
-          "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
-          "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
-          "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6", "ap-southeast-7",
-          "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2", "eu-north-1", "eu-south-1",
-          "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3", "il-central-1", "me-central-1",
-          "me-south-1", "mx-central-1", "sa-east-1", "us-east-1", "us-east-2", "us-west-1",
-          "us-west-2"
-        ],
-        "ports": [{"protocol": "tcp", "ports": "22"}]
-      },
-      "aws-translate": {
-        "label": "Amazon Translate",
-        "hosts": {"default": ["translate.{region}.amazonaws.com"]},
-        "regions": [
-          "ap-east-1", "ap-northeast-1", "ap-northeast-2", "ap-south-1", "ap-southeast-1",
-          "ap-southeast-2", "ca-central-1", "eu-central-1", "eu-north-1", "eu-west-1", "eu-west-2",
-          "eu-west-3", "us-east-1", "us-east-2", "us-west-1", "us-west-2"
-        ],
-        "ports": [{"protocol": "tcp", "ports": "443"}]
+        "aws-appconfig": {
+          "label": "AWS AppConfig",
+          "hosts": {"default": ["appconfigdata.{region}.amazonaws.com"]},
+          "regions": [
+            "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
+            "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
+            "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6",
+            "ap-southeast-7", "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2",
+            "eu-north-1", "eu-south-1", "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3",
+            "il-central-1", "me-central-1", "me-south-1", "mx-central-1", "sa-east-1", "sa-west-1",
+            "us-east-1", "us-east-2", "us-west-1", "us-west-2"
+          ],
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "aws-bedrock": {
+          "label": "Amazon Bedrock",
+          "hosts": {"default": ["bedrock-runtime.{region}.amazonaws.com"]},
+          "regions": [
+            "af-south-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2", "ap-northeast-3",
+            "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2", "ap-southeast-3",
+            "ap-southeast-4", "ap-southeast-5", "ap-southeast-6", "ap-southeast-7", "ca-central-1",
+            "ca-west-1", "eu-central-1", "eu-central-2", "eu-north-1", "eu-south-1", "eu-south-2",
+            "eu-west-1", "eu-west-2", "eu-west-3", "il-central-1", "me-central-1", "me-south-1",
+            "mx-central-1", "sa-east-1", "us-east-1", "us-east-2", "us-west-1", "us-west-2"
+          ],
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "aws-bedrock-agents": {
+          "label": "Amazon Bedrock Agents",
+          "hosts": {"default": ["bedrock-agent-runtime.{region}.amazonaws.com"]},
+          "regions": [
+            "af-south-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2", "ap-northeast-3",
+            "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2", "ap-southeast-3",
+            "ap-southeast-4", "ap-southeast-5", "ap-southeast-6", "ap-southeast-7", "ca-central-1",
+            "ca-west-1", "eu-central-1", "eu-central-2", "eu-north-1", "eu-south-1", "eu-south-2",
+            "eu-west-1", "eu-west-2", "eu-west-3", "il-central-1", "mx-central-1", "sa-east-1",
+            "us-east-1", "us-east-2", "us-west-1", "us-west-2"
+          ],
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "aws-cloudwatch": {
+          "label": "Amazon CloudWatch",
+          "hosts": {"default": ["monitoring.{region}.amazonaws.com"]},
+          "regions": [
+            "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
+            "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
+            "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6",
+            "ap-southeast-7", "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2",
+            "eu-north-1", "eu-south-1", "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3",
+            "il-central-1", "me-central-1", "me-south-1", "mx-central-1", "sa-east-1", "sa-west-1",
+            "us-east-1", "us-east-2", "us-west-1", "us-west-2"
+          ],
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "aws-cloudwatch-logs": {
+          "label": "Amazon CloudWatch Logs",
+          "hosts": {"default": ["logs.{region}.amazonaws.com"]},
+          "regions": [
+            "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
+            "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
+            "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6",
+            "ap-southeast-7", "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2",
+            "eu-north-1", "eu-south-1", "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3",
+            "il-central-1", "me-central-1", "me-south-1", "mx-central-1", "sa-east-1", "sa-west-1",
+            "us-east-1", "us-east-2", "us-west-1", "us-west-2"
+          ],
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "aws-cognito": {
+          "label": "Amazon Cognito",
+          "hosts": {
+            "default": ["cognito-idp.{region}.amazonaws.com", "cognito-identity.{region}.amazonaws.com"]
+          },
+          "regions": [
+            "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
+            "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
+            "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6",
+            "ap-southeast-7", "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2",
+            "eu-north-1", "eu-south-1", "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3",
+            "il-central-1", "me-central-1", "me-south-1", "mx-central-1", "sa-east-1", "us-east-1",
+            "us-east-2", "us-west-1", "us-west-2"
+          ],
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "aws-dynamodb": {
+          "label": "Amazon DynamoDB",
+          "addresses": {"list": "amazon", "select": {"service": "DYNAMODB"}, "opens": "service"},
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "aws-eventbridge": {
+          "label": "Amazon EventBridge",
+          "hosts": {"default": ["events.{region}.amazonaws.com"]},
+          "regions": [
+            "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
+            "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
+            "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6",
+            "ap-southeast-7", "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2",
+            "eu-north-1", "eu-south-1", "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3",
+            "il-central-1", "me-central-1", "me-south-1", "mx-central-1", "sa-east-1", "sa-west-1",
+            "us-east-1", "us-east-2", "us-west-1", "us-west-2"
+          ],
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "aws-firehose": {
+          "label": "Amazon Data Firehose",
+          "hosts": {"default": ["firehose.{region}.amazonaws.com"]},
+          "regions": [
+            "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
+            "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
+            "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6",
+            "ap-southeast-7", "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2",
+            "eu-north-1", "eu-south-1", "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3",
+            "il-central-1", "me-central-1", "me-south-1", "mx-central-1", "sa-east-1", "us-east-1",
+            "us-east-2", "us-west-1", "us-west-2"
+          ],
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "aws-iot-core": {
+          "label": "AWS IoT Core",
+          "hosts": {"default": ["{account}-ats.iot.{region}.amazonaws.com"]},
+          "regions": [
+            "ap-east-1", "ap-northeast-1", "ap-northeast-2", "ap-south-1", "ap-southeast-1",
+            "ap-southeast-2", "ap-southeast-5", "ca-central-1", "eu-central-1", "eu-north-1",
+            "eu-south-1", "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3", "il-central-1",
+            "me-central-1", "me-south-1", "sa-east-1", "us-east-1", "us-east-2", "us-west-1",
+            "us-west-2"
+          ],
+          "ports": [
+            {"protocol": "tcp", "ports": "443"},
+            {"protocol": "tcp", "ports": "8443"},
+            {"protocol": "tcp", "ports": "8883"}
+          ]
+        },
+        "aws-kinesis": {
+          "label": "Amazon Kinesis Data Streams",
+          "hosts": {"default": ["kinesis.{region}.amazonaws.com"]},
+          "regions": [
+            "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
+            "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
+            "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6",
+            "ap-southeast-7", "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2",
+            "eu-north-1", "eu-south-1", "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3",
+            "il-central-1", "me-central-1", "me-south-1", "mx-central-1", "sa-east-1", "sa-west-1",
+            "us-east-1", "us-east-2", "us-west-1", "us-west-2"
+          ],
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "aws-kms": {
+          "label": "AWS KMS",
+          "hosts": {"default": ["kms.{region}.amazonaws.com"]},
+          "regions": [
+            "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
+            "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
+            "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6",
+            "ap-southeast-7", "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2",
+            "eu-north-1", "eu-south-1", "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3",
+            "il-central-1", "me-central-1", "me-south-1", "mx-central-1", "sa-east-1", "sa-west-1",
+            "us-east-1", "us-east-2", "us-west-1", "us-west-2"
+          ],
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "aws-lambda": {
+          "label": "AWS Lambda",
+          "hosts": {"default": ["lambda.{region}.amazonaws.com"]},
+          "regions": [
+            "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
+            "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
+            "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6",
+            "ap-southeast-7", "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2",
+            "eu-north-1", "eu-south-1", "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3",
+            "il-central-1", "me-central-1", "me-south-1", "mx-central-1", "sa-east-1", "sa-west-1",
+            "us-east-1", "us-east-2", "us-west-1", "us-west-2"
+          ],
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "aws-polly": {
+          "label": "Amazon Polly",
+          "hosts": {"default": ["polly.{region}.amazonaws.com"]},
+          "regions": [
+            "af-south-1", "ap-east-1", "ap-northeast-1", "ap-northeast-2", "ap-northeast-3",
+            "ap-south-1", "ap-southeast-1", "ap-southeast-2", "ap-southeast-5", "ap-southeast-7",
+            "ca-central-1", "eu-central-1", "eu-central-2", "eu-north-1", "eu-south-2", "eu-west-1",
+            "eu-west-2", "eu-west-3", "me-south-1", "sa-east-1", "us-east-1", "us-east-2",
+            "us-west-1", "us-west-2"
+          ],
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "aws-rekognition": {
+          "label": "Amazon Rekognition",
+          "hosts": {"default": ["rekognition.{region}.amazonaws.com"]},
+          "regions": [
+            "ap-northeast-1", "ap-northeast-2", "ap-south-1", "ap-southeast-1", "ap-southeast-2",
+            "ap-southeast-5", "ap-southeast-7", "ca-central-1", "eu-central-1", "eu-south-2",
+            "eu-west-1", "eu-west-2", "il-central-1", "sa-east-1", "us-east-1", "us-east-2",
+            "us-west-1", "us-west-2"
+          ],
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "aws-s3": {
+          "label": "Amazon S3",
+          "addresses": {"list": "amazon", "select": {"service": "S3"}, "opens": "service"},
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "aws-secrets-manager": {
+          "label": "AWS Secrets Manager",
+          "hosts": {"default": ["secretsmanager.{region}.amazonaws.com"]},
+          "regions": [
+            "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
+            "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
+            "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6",
+            "ap-southeast-7", "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2",
+            "eu-north-1", "eu-south-1", "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3",
+            "il-central-1", "me-central-1", "me-south-1", "mx-central-1", "sa-east-1", "sa-west-1",
+            "us-east-1", "us-east-2", "us-west-1", "us-west-2"
+          ],
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "aws-ses": {
+          "label": "Amazon SES",
+          "hosts": {"default": ["email.{region}.amazonaws.com"]},
+          "regions": [
+            "af-south-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2", "ap-northeast-3",
+            "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2", "ap-southeast-3",
+            "ap-southeast-4", "ap-southeast-5", "ap-southeast-6", "ap-southeast-7", "ca-central-1",
+            "ca-west-1", "eu-central-1", "eu-central-2", "eu-north-1", "eu-south-1", "eu-south-2",
+            "eu-west-1", "eu-west-2", "eu-west-3", "il-central-1", "me-south-1", "mx-central-1",
+            "sa-east-1", "us-east-1", "us-east-2", "us-west-1", "us-west-2"
+          ],
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "aws-ses-smtp": {
+          "label": "Amazon SES SMTP",
+          "hosts": {"default": ["email-smtp.{region}.amazonaws.com"]},
+          "regions": [
+            "ap-northeast-1", "ap-northeast-2", "ap-northeast-3", "ap-south-1", "ap-southeast-1",
+            "ap-southeast-2", "ca-central-1", "eu-central-1", "eu-north-1", "eu-west-1",
+            "eu-west-2", "eu-west-3", "me-south-1", "sa-east-1", "us-east-1", "us-east-2",
+            "us-west-1", "us-west-2"
+          ],
+          "ports": [
+            {"protocol": "tcp", "ports": "465"},
+            {"protocol": "tcp", "ports": "587"},
+            {"protocol": "tcp", "ports": "2465"},
+            {"protocol": "tcp", "ports": "2587"}
+          ]
+        },
+        "aws-sns": {
+          "label": "Amazon SNS",
+          "hosts": {"default": ["sns.{region}.amazonaws.com"]},
+          "regions": [
+            "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
+            "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
+            "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6",
+            "ap-southeast-7", "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2",
+            "eu-north-1", "eu-south-1", "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3",
+            "il-central-1", "me-central-1", "me-south-1", "mx-central-1", "sa-east-1", "sa-west-1",
+            "us-east-1", "us-east-2", "us-west-1", "us-west-2"
+          ],
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "aws-sqs": {
+          "label": "Amazon SQS",
+          "hosts": {"default": ["sqs.{region}.amazonaws.com"]},
+          "regions": [
+            "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
+            "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
+            "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6",
+            "ap-southeast-7", "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2",
+            "eu-north-1", "eu-south-1", "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3",
+            "il-central-1", "me-central-1", "me-south-1", "mx-central-1", "sa-east-1", "sa-west-1",
+            "us-east-1", "us-east-2", "us-west-1", "us-west-2"
+          ],
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "aws-step-functions": {
+          "label": "AWS Step Functions",
+          "hosts": {"default": ["states.{region}.amazonaws.com"]},
+          "regions": [
+            "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
+            "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
+            "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6",
+            "ap-southeast-7", "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2",
+            "eu-north-1", "eu-south-1", "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3",
+            "il-central-1", "me-central-1", "me-south-1", "mx-central-1", "sa-east-1", "sa-west-1",
+            "us-east-1", "us-east-2", "us-west-1", "us-west-2"
+          ],
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "aws-sts": {
+          "label": "AWS STS",
+          "hosts": {"default": ["sts.{region}.amazonaws.com"]},
+          "regions": [
+            "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
+            "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
+            "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6",
+            "ap-southeast-7", "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2",
+            "eu-north-1", "eu-south-1", "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3",
+            "il-central-1", "me-central-1", "me-south-1", "mx-central-1", "sa-east-1", "sa-west-1",
+            "us-east-1", "us-east-2", "us-west-1", "us-west-2"
+          ],
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "aws-systems-manager": {
+          "label": "AWS Systems Manager",
+          "hosts": {"default": ["ssm.{region}.amazonaws.com"]},
+          "regions": [
+            "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
+            "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
+            "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6",
+            "ap-southeast-7", "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2",
+            "eu-north-1", "eu-south-1", "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3",
+            "il-central-1", "me-central-1", "me-south-1", "mx-central-1", "sa-east-1", "sa-west-1",
+            "us-east-1", "us-east-2", "us-west-1", "us-west-2"
+          ],
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "aws-textract": {
+          "label": "Amazon Textract",
+          "hosts": {"default": ["textract.{region}.amazonaws.com"]},
+          "regions": [
+            "ap-northeast-1", "ap-northeast-2", "ap-south-1", "ap-southeast-1", "ap-southeast-2",
+            "ca-central-1", "eu-central-1", "eu-central-2", "eu-south-2", "eu-west-1", "eu-west-2",
+            "eu-west-3", "us-east-1", "us-east-2", "us-west-1", "us-west-2"
+          ],
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "aws-transcribe": {
+          "label": "Amazon Transcribe",
+          "hosts": {"default": ["transcribe.{region}.amazonaws.com"]},
+          "regions": [
+            "af-south-1", "ap-east-1", "ap-northeast-1", "ap-northeast-2", "ap-south-1",
+            "ap-southeast-1", "ap-southeast-2", "ca-central-1", "eu-central-1", "eu-central-2",
+            "eu-north-1", "eu-west-1", "eu-west-2", "eu-west-3", "me-south-1", "sa-east-1",
+            "us-east-1", "us-east-2", "us-west-1", "us-west-2"
+          ],
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "aws-transcribe-streaming": {
+          "label": "Amazon Transcribe streaming",
+          "hosts": {"default": ["transcribestreaming.{region}.amazonaws.com"]},
+          "regions": [
+            "af-south-1", "ap-northeast-1", "ap-northeast-2", "ap-south-1", "ap-southeast-1",
+            "ap-southeast-2", "ap-southeast-5", "ap-southeast-7", "ca-central-1", "eu-central-1",
+            "eu-central-2", "eu-west-1", "eu-west-2", "mx-central-1", "sa-east-1", "us-east-1",
+            "us-east-2", "us-west-2"
+          ],
+          "ports": [{"protocol": "tcp", "ports": "443"}, {"protocol": "tcp", "ports": "8443"}]
+        },
+        "aws-transfer-family": {
+          "label": "AWS Transfer Family",
+          "hosts": {"default": ["{account}.server.transfer.{region}.amazonaws.com"]},
+          "regions": [
+            "af-south-1", "ap-east-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2",
+            "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1", "ap-southeast-2",
+            "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6",
+            "ap-southeast-7", "ca-central-1", "ca-west-1", "eu-central-1", "eu-central-2",
+            "eu-north-1", "eu-south-1", "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3",
+            "il-central-1", "me-central-1", "me-south-1", "mx-central-1", "sa-east-1", "us-east-1",
+            "us-east-2", "us-west-1", "us-west-2"
+          ],
+          "ports": [{"protocol": "tcp", "ports": "22"}]
+        },
+        "aws-translate": {
+          "label": "Amazon Translate",
+          "hosts": {"default": ["translate.{region}.amazonaws.com"]},
+          "regions": [
+            "ap-east-1", "ap-northeast-1", "ap-northeast-2", "ap-south-1", "ap-southeast-1",
+            "ap-southeast-2", "ca-central-1", "eu-central-1", "eu-north-1", "eu-west-1",
+            "eu-west-2", "eu-west-3", "us-east-1", "us-east-2", "us-west-1", "us-west-2"
+          ],
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        }
       }
     },
     "azure": {
-      "azure-ai-search": {
-        "label": "Azure AI Search",
-        "hosts": {"default": ["{account}.search.windows.net"]},
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "azure-ai-services": {
-        "label": "Azure AI services",
-        "hosts": {"default": ["{account}.cognitiveservices.azure.com", "{account}.services.ai.azure.com"]},
-        "addresses": {"list": "azure", "select": {"tag": "CognitiveServicesManagement"}, "opens": "service"},
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "azure-app-configuration": {
-        "label": "Azure App Configuration",
-        "hosts": {"default": ["{account}.azconfig.io"]},
-        "addresses": {"list": "azure", "select": {"tag": "AppConfiguration"}, "opens": "service"},
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "azure-cosmos-db": {
-        "label": "Azure Cosmos DB, gateway mode",
-        "hosts": {"default": ["{account}.documents.azure.com"]},
-        "addresses": {"list": "azure", "select": {"tag": "AzureCosmosDB"}, "opens": "service"},
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "azure-cosmos-db-direct": {
-        "label": "Azure Cosmos DB, direct mode",
-        "addresses": {"list": "azure", "select": {"tag": "AzureCosmosDB"}, "opens": "service"},
-        "ports": [{"protocol": "tcp", "ports": "443"}, {"protocol": "tcp", "ports": "10000-20000"}]
-      },
-      "azure-event-hubs": {
-        "label": "Azure Event Hubs",
-        "hosts": {"default": ["{account}.servicebus.windows.net"]},
-        "addresses": {"list": "azure", "select": {"tag": "EventHub"}, "opens": "service"},
-        "ports": [
-          {"protocol": "tcp", "ports": "443"},
-          {"protocol": "tcp", "ports": "5671"},
-          {"protocol": "tcp", "ports": "5672"},
-          {"protocol": "tcp", "ports": "9093"}
-        ]
-      },
-      "azure-iot-hub": {
-        "label": "Azure IoT Hub",
-        "hosts": {"default": ["{account}.azure-devices.net"]},
-        "addresses": {"list": "azure", "select": {"tag": "AzureIoTHub"}, "opens": "service"},
-        "ports": [
-          {"protocol": "tcp", "ports": "443"},
-          {"protocol": "tcp", "ports": "5671"},
-          {"protocol": "tcp", "ports": "8883"}
-        ]
-      },
-      "azure-key-vault": {
-        "label": "Azure Key Vault",
-        "hosts": {"default": ["{account}.vault.azure.net"]},
-        "addresses": {"list": "azure", "select": {"tag": "AzureKeyVault"}, "opens": "service"},
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "azure-monitor": {
-        "label": "Azure Monitor and Application Insights",
-        "addresses": {"list": "azure", "select": {"tag": "AzureMonitor"}, "opens": "service"},
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "azure-openai": {
-        "label": "Azure OpenAI",
-        "hosts": {"default": ["{account}.openai.azure.com"]},
-        "addresses": {"list": "azure", "select": {"tag": "CognitiveServicesManagement"}, "opens": "service"},
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "azure-service-bus": {
-        "label": "Azure Service Bus",
-        "hosts": {"default": ["{account}.servicebus.windows.net"]},
-        "addresses": {"list": "azure", "select": {"tag": "ServiceBus"}, "opens": "service"},
-        "ports": [
-          {"protocol": "tcp", "ports": "443"},
-          {"protocol": "tcp", "ports": "5671"},
-          {"protocol": "tcp", "ports": "5672"}
-        ]
-      },
-      "azure-signalr": {
-        "label": "Azure SignalR",
-        "hosts": {"default": ["{account}.service.signalr.net"]},
-        "addresses": {"list": "azure", "select": {"tag": "AzureSignalR"}, "opens": "service"},
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "azure-speech": {
-        "label": "Azure Speech",
-        "hosts": {
-          "default": [
-            "{region}.stt.speech.microsoft.com", "{region}.tts.speech.microsoft.com",
-            "{region}.api.cognitive.microsoft.com"
+      "label": "Azure",
+      "services": {
+        "azure-ai-search": {
+          "label": "Azure AI Search",
+          "hosts": {"default": ["{account}.search.windows.net"]},
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "azure-ai-services": {
+          "label": "Azure AI services",
+          "hosts": {"default": ["{account}.cognitiveservices.azure.com", "{account}.services.ai.azure.com"]},
+          "addresses": {"list": "azure", "select": {"tag": "CognitiveServicesManagement"}, "opens": "service"},
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "azure-app-configuration": {
+          "label": "Azure App Configuration",
+          "hosts": {"default": ["{account}.azconfig.io"]},
+          "addresses": {"list": "azure", "select": {"tag": "AppConfiguration"}, "opens": "service"},
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "azure-cosmos-db": {
+          "label": "Azure Cosmos DB, gateway mode",
+          "hosts": {"default": ["{account}.documents.azure.com"]},
+          "addresses": {"list": "azure", "select": {"tag": "AzureCosmosDB"}, "opens": "service"},
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "azure-cosmos-db-direct": {
+          "label": "Azure Cosmos DB, direct mode",
+          "addresses": {"list": "azure", "select": {"tag": "AzureCosmosDB"}, "opens": "service"},
+          "ports": [{"protocol": "tcp", "ports": "443"}, {"protocol": "tcp", "ports": "10000-20000"}]
+        },
+        "azure-event-hubs": {
+          "label": "Azure Event Hubs",
+          "hosts": {"default": ["{account}.servicebus.windows.net"]},
+          "addresses": {"list": "azure", "select": {"tag": "EventHub"}, "opens": "service"},
+          "ports": [
+            {"protocol": "tcp", "ports": "443"},
+            {"protocol": "tcp", "ports": "5671"},
+            {"protocol": "tcp", "ports": "5672"},
+            {"protocol": "tcp", "ports": "9093"}
           ]
         },
-        "regions": [
-          "australiaeast", "brazilsouth", "canadacentral", "canadaeast", "centralindia",
-          "centralus", "eastasia", "eastus", "eastus2", "francecentral", "germanywestcentral",
-          "italynorth", "japaneast", "japanwest", "koreacentral", "northcentralus", "northeurope",
-          "norwayeast", "qatarcentral", "southafricanorth", "southcentralus", "southeastasia",
-          "swedencentral", "switzerlandnorth", "switzerlandwest", "uaenorth", "uksouth", "ukwest",
-          "westcentralus", "westeurope", "westus", "westus2", "westus3"
-        ],
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "azure-storage": {
-        "label": "Azure Storage, blobs",
-        "hosts": {"default": ["{account}.blob.core.windows.net"]},
-        "addresses": {"list": "azure", "select": {"tag": "Storage"}, "opens": "service"},
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "azure-storage-data-lake": {
-        "label": "Azure Storage, Data Lake",
-        "hosts": {"default": ["{account}.dfs.core.windows.net"]},
-        "addresses": {"list": "azure", "select": {"tag": "Storage"}, "opens": "service"},
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "azure-storage-files": {
-        "label": "Azure Storage, files",
-        "hosts": {"default": ["{account}.file.core.windows.net"]},
-        "addresses": {"list": "azure", "select": {"tag": "Storage"}, "opens": "service"},
-        "ports": [{"protocol": "tcp", "ports": "443"}, {"protocol": "tcp", "ports": "445"}]
-      },
-      "azure-storage-queues": {
-        "label": "Azure Storage, queues",
-        "hosts": {"default": ["{account}.queue.core.windows.net"]},
-        "addresses": {"list": "azure", "select": {"tag": "Storage"}, "opens": "service"},
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "azure-storage-tables": {
-        "label": "Azure Storage, tables",
-        "hosts": {"default": ["{account}.table.core.windows.net"]},
-        "addresses": {"list": "azure", "select": {"tag": "Storage"}, "opens": "service"},
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "azure-translator": {
-        "label": "Azure Translator",
-        "hosts": {
-          "default": ["api.cognitive.microsofttranslator.com"],
-          "europe": ["api-eur.cognitive.microsofttranslator.com"],
-          "americas": ["api-nam.cognitive.microsofttranslator.com"],
-          "asia-pacific": ["api-apc.cognitive.microsofttranslator.com"]
+        "azure-iot-hub": {
+          "label": "Azure IoT Hub",
+          "hosts": {"default": ["{account}.azure-devices.net"]},
+          "addresses": {"list": "azure", "select": {"tag": "AzureIoTHub"}, "opens": "service"},
+          "ports": [
+            {"protocol": "tcp", "ports": "443"},
+            {"protocol": "tcp", "ports": "5671"},
+            {"protocol": "tcp", "ports": "8883"}
+          ]
         },
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "azure-web-pubsub": {
-        "label": "Azure Web PubSub",
-        "hosts": {"default": ["{account}.webpubsub.azure.com"]},
-        "addresses": {"list": "azure", "select": {"tag": "AzureWebPubSub"}, "opens": "service"},
-        "ports": [{"protocol": "tcp", "ports": "443"}]
+        "azure-key-vault": {
+          "label": "Azure Key Vault",
+          "hosts": {"default": ["{account}.vault.azure.net"]},
+          "addresses": {"list": "azure", "select": {"tag": "AzureKeyVault"}, "opens": "service"},
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "azure-monitor": {
+          "label": "Azure Monitor and Application Insights",
+          "addresses": {"list": "azure", "select": {"tag": "AzureMonitor"}, "opens": "service"},
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "azure-openai": {
+          "label": "Azure OpenAI",
+          "hosts": {"default": ["{account}.openai.azure.com"]},
+          "addresses": {"list": "azure", "select": {"tag": "CognitiveServicesManagement"}, "opens": "service"},
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "azure-service-bus": {
+          "label": "Azure Service Bus",
+          "hosts": {"default": ["{account}.servicebus.windows.net"]},
+          "addresses": {"list": "azure", "select": {"tag": "ServiceBus"}, "opens": "service"},
+          "ports": [
+            {"protocol": "tcp", "ports": "443"},
+            {"protocol": "tcp", "ports": "5671"},
+            {"protocol": "tcp", "ports": "5672"}
+          ]
+        },
+        "azure-signalr": {
+          "label": "Azure SignalR",
+          "hosts": {"default": ["{account}.service.signalr.net"]},
+          "addresses": {"list": "azure", "select": {"tag": "AzureSignalR"}, "opens": "service"},
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "azure-speech": {
+          "label": "Azure Speech",
+          "hosts": {
+            "default": [
+              "{region}.stt.speech.microsoft.com", "{region}.tts.speech.microsoft.com",
+              "{region}.api.cognitive.microsoft.com"
+            ]
+          },
+          "regions": [
+            "australiaeast", "brazilsouth", "canadacentral", "canadaeast", "centralindia",
+            "centralus", "eastasia", "eastus", "eastus2", "francecentral", "germanywestcentral",
+            "italynorth", "japaneast", "japanwest", "koreacentral", "northcentralus", "northeurope",
+            "norwayeast", "qatarcentral", "southafricanorth", "southcentralus", "southeastasia",
+            "swedencentral", "switzerlandnorth", "switzerlandwest", "uaenorth", "uksouth", "ukwest",
+            "westcentralus", "westeurope", "westus", "westus2", "westus3"
+          ],
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "azure-storage": {
+          "label": "Azure Storage, blobs",
+          "hosts": {"default": ["{account}.blob.core.windows.net"]},
+          "addresses": {"list": "azure", "select": {"tag": "Storage"}, "opens": "service"},
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "azure-storage-data-lake": {
+          "label": "Azure Storage, Data Lake",
+          "hosts": {"default": ["{account}.dfs.core.windows.net"]},
+          "addresses": {"list": "azure", "select": {"tag": "Storage"}, "opens": "service"},
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "azure-storage-files": {
+          "label": "Azure Storage, files",
+          "hosts": {"default": ["{account}.file.core.windows.net"]},
+          "addresses": {"list": "azure", "select": {"tag": "Storage"}, "opens": "service"},
+          "ports": [{"protocol": "tcp", "ports": "443"}, {"protocol": "tcp", "ports": "445"}]
+        },
+        "azure-storage-queues": {
+          "label": "Azure Storage, queues",
+          "hosts": {"default": ["{account}.queue.core.windows.net"]},
+          "addresses": {"list": "azure", "select": {"tag": "Storage"}, "opens": "service"},
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "azure-storage-tables": {
+          "label": "Azure Storage, tables",
+          "hosts": {"default": ["{account}.table.core.windows.net"]},
+          "addresses": {"list": "azure", "select": {"tag": "Storage"}, "opens": "service"},
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "azure-translator": {
+          "label": "Azure Translator",
+          "hosts": {
+            "default": ["api.cognitive.microsofttranslator.com"],
+            "europe": ["api-eur.cognitive.microsofttranslator.com"],
+            "americas": ["api-nam.cognitive.microsofttranslator.com"],
+            "asia-pacific": ["api-apc.cognitive.microsofttranslator.com"]
+          },
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "azure-web-pubsub": {
+          "label": "Azure Web PubSub",
+          "hosts": {"default": ["{account}.webpubsub.azure.com"]},
+          "addresses": {"list": "azure", "select": {"tag": "AzureWebPubSub"}, "opens": "service"},
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        }
       }
     },
     "cloudflare": {
-      "cloudflare-access": {
-        "label": "Cloudflare Access sign-in",
-        "hosts": {"default": ["{account}.cloudflareaccess.com"]},
-        "addresses": {"list": "cloudflare", "opens": "provider"},
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "cloudflare-ai-gateway": {
-        "label": "Cloudflare AI Gateway",
-        "hosts": {"default": ["gateway.ai.cloudflare.com"]},
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "cloudflare-api": {
-        "label": "Cloudflare API, with D1, KV, Queues and Workers AI",
-        "hosts": {"default": ["api.cloudflare.com"]},
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "cloudflare-images": {
-        "label": "Cloudflare Images",
-        "hosts": {"default": ["imagedelivery.net", "upload.imagedelivery.net"]},
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "cloudflare-r2": {
-        "label": "Cloudflare R2",
-        "hosts": {
-          "default": ["{account}.r2.cloudflarestorage.com"],
-          "eu": ["{account}.eu.r2.cloudflarestorage.com"],
-          "us": ["{account}.us.r2.cloudflarestorage.com"],
-          "fedramp": ["{account}.fedramp.r2.cloudflarestorage.com"]
+      "label": "Cloudflare",
+      "services": {
+        "cloudflare-access": {
+          "label": "Cloudflare Access sign-in",
+          "hosts": {"default": ["{account}.cloudflareaccess.com"]},
+          "addresses": {"list": "cloudflare", "opens": "provider"},
+          "ports": [{"protocol": "tcp", "ports": "443"}]
         },
-        "addresses": {"list": "cloudflare", "opens": "provider"},
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "cloudflare-stream": {
-        "label": "Cloudflare Stream",
-        "hosts": {
-          "default": [
-            "customer-{account}.cloudflarestream.com", "videodelivery.net",
-            "upload.videodelivery.net"
+        "cloudflare-ai-gateway": {
+          "label": "Cloudflare AI Gateway",
+          "hosts": {"default": ["gateway.ai.cloudflare.com"]},
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "cloudflare-api": {
+          "label": "Cloudflare API, with D1, KV, Queues and Workers AI",
+          "hosts": {"default": ["api.cloudflare.com"]},
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "cloudflare-images": {
+          "label": "Cloudflare Images",
+          "hosts": {"default": ["imagedelivery.net", "upload.imagedelivery.net"]},
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "cloudflare-r2": {
+          "label": "Cloudflare R2",
+          "hosts": {
+            "default": ["{account}.r2.cloudflarestorage.com"],
+            "eu": ["{account}.eu.r2.cloudflarestorage.com"],
+            "us": ["{account}.us.r2.cloudflarestorage.com"],
+            "fedramp": ["{account}.fedramp.r2.cloudflarestorage.com"]
+          },
+          "addresses": {"list": "cloudflare", "opens": "provider"},
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "cloudflare-stream": {
+          "label": "Cloudflare Stream",
+          "hosts": {
+            "default": [
+              "customer-{account}.cloudflarestream.com", "videodelivery.net",
+              "upload.videodelivery.net"
+            ]
+          },
+          "addresses": {"list": "cloudflare", "opens": "provider"},
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "cloudflare-tunnel": {
+          "label": "Cloudflare Tunnel",
+          "hosts": {
+            "default": ["region1.v2.argotunnel.com", "region2.v2.argotunnel.com"],
+            "us": ["us-region1.v2.argotunnel.com", "us-region2.v2.argotunnel.com"],
+            "fedramp": ["fed-region1.v2.argotunnel.com", "fed-region2.v2.argotunnel.com"]
+          },
+          "ports": [{"protocol": "tcp", "ports": "7844"}, {"protocol": "udp", "ports": "7844"}]
+        },
+        "cloudflare-turn": {
+          "label": "Cloudflare STUN and TURN",
+          "hosts": {"default": ["stun.cloudflare.com", "turn.cloudflare.com"]},
+          "ports": [
+            {"protocol": "tcp", "ports": "80"},
+            {"protocol": "tcp", "ports": "443"},
+            {"protocol": "tcp", "ports": "3478"},
+            {"protocol": "tcp", "ports": "5349"},
+            {"protocol": "udp", "ports": "443"},
+            {"protocol": "udp", "ports": "3478"}
           ]
-        },
-        "addresses": {"list": "cloudflare", "opens": "provider"},
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "cloudflare-tunnel": {
-        "label": "Cloudflare Tunnel",
-        "hosts": {
-          "default": ["region1.v2.argotunnel.com", "region2.v2.argotunnel.com"],
-          "us": ["us-region1.v2.argotunnel.com", "us-region2.v2.argotunnel.com"],
-          "fedramp": ["fed-region1.v2.argotunnel.com", "fed-region2.v2.argotunnel.com"]
-        },
-        "ports": [{"protocol": "tcp", "ports": "7844"}, {"protocol": "udp", "ports": "7844"}]
-      },
-      "cloudflare-turn": {
-        "label": "Cloudflare STUN and TURN",
-        "hosts": {"default": ["stun.cloudflare.com", "turn.cloudflare.com"]},
-        "ports": [
-          {"protocol": "tcp", "ports": "80"},
-          {"protocol": "tcp", "ports": "443"},
-          {"protocol": "tcp", "ports": "3478"},
-          {"protocol": "tcp", "ports": "5349"},
-          {"protocol": "udp", "ports": "443"},
-          {"protocol": "udp", "ports": "3478"}
-        ]
+        }
       }
     },
     "dynamics-365": {
-      "dynamics-365-business-central": {
-        "label": "Dynamics 365 Business Central",
-        "hosts": {"default": ["api.businesscentral.dynamics.com"]},
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "dynamics-365-dataverse": {
-        "label": "Dynamics 365 and Dataverse",
-        "hosts": {
-          "nam": ["{account}.crm.dynamics.com", "{account}.api.crm.dynamics.com"],
-          "sam": ["{account}.crm2.dynamics.com", "{account}.api.crm2.dynamics.com"],
-          "can": ["{account}.crm3.dynamics.com", "{account}.api.crm3.dynamics.com"],
-          "eur": ["{account}.crm4.dynamics.com", "{account}.api.crm4.dynamics.com"],
-          "apj": ["{account}.crm5.dynamics.com", "{account}.api.crm5.dynamics.com"],
-          "oce": ["{account}.crm6.dynamics.com", "{account}.api.crm6.dynamics.com"],
-          "jpn": ["{account}.crm7.dynamics.com", "{account}.api.crm7.dynamics.com"],
-          "ind": ["{account}.crm8.dynamics.com", "{account}.api.crm8.dynamics.com"],
-          "gcc": ["{account}.crm9.dynamics.com", "{account}.api.crm9.dynamics.com"],
-          "gbr": ["{account}.crm11.dynamics.com", "{account}.api.crm11.dynamics.com"],
-          "fra": ["{account}.crm12.dynamics.com", "{account}.api.crm12.dynamics.com"],
-          "zaf": ["{account}.crm14.dynamics.com", "{account}.api.crm14.dynamics.com"],
-          "uae": ["{account}.crm15.dynamics.com", "{account}.api.crm15.dynamics.com"],
-          "ger": ["{account}.crm16.dynamics.com", "{account}.api.crm16.dynamics.com"],
-          "che": ["{account}.crm17.dynamics.com", "{account}.api.crm17.dynamics.com"],
-          "nor": ["{account}.crm19.dynamics.com", "{account}.api.crm19.dynamics.com"],
-          "sgp": ["{account}.crm20.dynamics.com", "{account}.api.crm20.dynamics.com"],
-          "swe": ["{account}.crm22.dynamics.com", "{account}.api.crm22.dynamics.com"],
-          "kor": ["{account}.crm21.dynamics.com", "{account}.api.crm21.dynamics.com"]
+      "label": "Dynamics 365",
+      "services": {
+        "dynamics-365-business-central": {
+          "label": "Dynamics 365 Business Central",
+          "hosts": {"default": ["api.businesscentral.dynamics.com"]},
+          "ports": [{"protocol": "tcp", "ports": "443"}]
         },
-        "ports": [{"protocol": "tcp", "ports": "443"}]
+        "dynamics-365-dataverse": {
+          "label": "Dynamics 365 and Dataverse",
+          "hosts": {
+            "nam": ["{account}.crm.dynamics.com", "{account}.api.crm.dynamics.com"],
+            "sam": ["{account}.crm2.dynamics.com", "{account}.api.crm2.dynamics.com"],
+            "can": ["{account}.crm3.dynamics.com", "{account}.api.crm3.dynamics.com"],
+            "eur": ["{account}.crm4.dynamics.com", "{account}.api.crm4.dynamics.com"],
+            "apj": ["{account}.crm5.dynamics.com", "{account}.api.crm5.dynamics.com"],
+            "oce": ["{account}.crm6.dynamics.com", "{account}.api.crm6.dynamics.com"],
+            "jpn": ["{account}.crm7.dynamics.com", "{account}.api.crm7.dynamics.com"],
+            "ind": ["{account}.crm8.dynamics.com", "{account}.api.crm8.dynamics.com"],
+            "gcc": ["{account}.crm9.dynamics.com", "{account}.api.crm9.dynamics.com"],
+            "gbr": ["{account}.crm11.dynamics.com", "{account}.api.crm11.dynamics.com"],
+            "fra": ["{account}.crm12.dynamics.com", "{account}.api.crm12.dynamics.com"],
+            "zaf": ["{account}.crm14.dynamics.com", "{account}.api.crm14.dynamics.com"],
+            "uae": ["{account}.crm15.dynamics.com", "{account}.api.crm15.dynamics.com"],
+            "ger": ["{account}.crm16.dynamics.com", "{account}.api.crm16.dynamics.com"],
+            "che": ["{account}.crm17.dynamics.com", "{account}.api.crm17.dynamics.com"],
+            "nor": ["{account}.crm19.dynamics.com", "{account}.api.crm19.dynamics.com"],
+            "sgp": ["{account}.crm20.dynamics.com", "{account}.api.crm20.dynamics.com"],
+            "swe": ["{account}.crm22.dynamics.com", "{account}.api.crm22.dynamics.com"],
+            "kor": ["{account}.crm21.dynamics.com", "{account}.api.crm21.dynamics.com"]
+          },
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        }
       }
     },
     "google": {
-      "google-apis": {
-        "label": "Google APIs and sign-in",
-        "addresses": {"list": "google", "opens": "provider"},
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "google-mail": {
-        "label": "Gmail SMTP, IMAP and POP",
-        "addresses": {"list": "google", "opens": "provider"},
-        "ports": [
-          {"protocol": "tcp", "ports": "465"},
-          {"protocol": "tcp", "ports": "587"},
-          {"protocol": "tcp", "ports": "993"},
-          {"protocol": "tcp", "ports": "995"}
-        ]
+      "label": "Google",
+      "services": {
+        "google-apis": {
+          "label": "Google APIs and sign-in",
+          "addresses": {"list": "google", "opens": "provider"},
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "google-mail": {
+          "label": "Gmail SMTP, IMAP and POP",
+          "addresses": {"list": "google", "opens": "provider"},
+          "ports": [
+            {"protocol": "tcp", "ports": "465"},
+            {"protocol": "tcp", "ports": "587"},
+            {"protocol": "tcp", "ports": "993"},
+            {"protocol": "tcp", "ports": "995"}
+          ]
+        }
       }
     },
     "microsoft-365": {
-      "microsoft-365-exchange": {
-        "label": "Exchange Online",
-        "addresses": {"list": "microsoft-365", "select": {"rows": [1, 56]}, "opens": "service"},
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "microsoft-365-exchange-mail": {
-        "label": "Exchange Online SMTP, IMAP and POP",
-        "addresses": {"list": "microsoft-365", "select": {"rows": [2, 56]}, "opens": "service"},
-        "ports": [
-          {"protocol": "tcp", "ports": "443"},
-          {"protocol": "tcp", "ports": "143"},
-          {"protocol": "tcp", "ports": "587"},
-          {"protocol": "tcp", "ports": "993"},
-          {"protocol": "tcp", "ports": "995"}
-        ]
-      },
-      "microsoft-365-sharepoint": {
-        "label": "SharePoint Online and OneDrive",
-        "addresses": {"list": "microsoft-365", "select": {"rows": [31, 56]}, "opens": "service"},
-        "ports": [{"protocol": "tcp", "ports": "443"}]
-      },
-      "microsoft-365-teams": {
-        "label": "Microsoft Teams",
-        "addresses": {"list": "microsoft-365", "select": {"rows": [11, 12, 56]}, "opens": "service"},
-        "ports": [
-          {"protocol": "tcp", "ports": "443"},
-          {"protocol": "udp", "ports": "443"},
-          {"protocol": "udp", "ports": "3478-3481"}
-        ]
-      },
-      "microsoft-entra": {
-        "label": "Microsoft Entra sign-in and Microsoft Graph",
-        "addresses": {"list": "microsoft-365", "select": {"rows": [56]}, "opens": "service"},
-        "ports": [{"protocol": "tcp", "ports": "443"}]
+      "label": "Microsoft 365",
+      "services": {
+        "microsoft-365-exchange": {
+          "label": "Exchange Online",
+          "addresses": {"list": "microsoft-365", "select": {"rows": [1, 56]}, "opens": "service"},
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "microsoft-365-exchange-mail": {
+          "label": "Exchange Online SMTP, IMAP and POP",
+          "addresses": {"list": "microsoft-365", "select": {"rows": [2, 56]}, "opens": "service"},
+          "ports": [
+            {"protocol": "tcp", "ports": "443"},
+            {"protocol": "tcp", "ports": "143"},
+            {"protocol": "tcp", "ports": "587"},
+            {"protocol": "tcp", "ports": "993"},
+            {"protocol": "tcp", "ports": "995"}
+          ]
+        },
+        "microsoft-365-sharepoint": {
+          "label": "SharePoint Online and OneDrive",
+          "addresses": {"list": "microsoft-365", "select": {"rows": [31, 56]}, "opens": "service"},
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        },
+        "microsoft-365-teams": {
+          "label": "Microsoft Teams",
+          "addresses": {"list": "microsoft-365", "select": {"rows": [11, 12, 56]}, "opens": "service"},
+          "ports": [
+            {"protocol": "tcp", "ports": "443"},
+            {"protocol": "udp", "ports": "443"},
+            {"protocol": "udp", "ports": "3478-3481"}
+          ]
+        },
+        "microsoft-entra": {
+          "label": "Microsoft Entra sign-in and Microsoft Graph",
+          "addresses": {"list": "microsoft-365", "select": {"rows": [56]}, "opens": "service"},
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        }
       }
     }
   }

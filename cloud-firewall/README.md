@@ -75,18 +75,24 @@ A part of it, `example-voice` is an example:
   },
   "clouds": {
     "amazon": {
-      "aws-s3": {
-        "label": "Amazon S3",
-        "addresses": {"list": "amazon", "select": {"service": "S3"}, "opens": "service"},
-        "ports": [{"protocol": "tcp", "ports": "443"}]
+      "label": "Amazon",
+      "services": {
+        "aws-s3": {
+          "label": "Amazon S3",
+          "addresses": {"list": "amazon", "select": {"service": "S3"}, "opens": "service"},
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        }
       }
     },
     "azure": {
-      "azure-storage": {
-        "label": "Azure Storage, blobs",
-        "hosts": {"default": ["{account}.blob.core.windows.net"]},
-        "addresses": {"list": "azure", "select": {"tag": "Storage"}, "opens": "service"},
-        "ports": [{"protocol": "tcp", "ports": "443"}]
+      "label": "Azure",
+      "services": {
+        "azure-storage": {
+          "label": "Azure Storage, blobs",
+          "hosts": {"default": ["{account}.blob.core.windows.net"]},
+          "addresses": {"list": "azure", "select": {"tag": "Storage"}, "opens": "service"},
+          "ports": [{"protocol": "tcp", "ports": "443"}]
+        }
       }
     }
   }
@@ -99,7 +105,9 @@ A part of it, `example-voice` is an example:
 
 ### `clouds`
 
-The services by provider. An application names a service by its id alone, such as `aws-s3`, so an id is there only once.
+Each provider has a `label` and its `services`. An application names a service by its id alone, such as `aws-s3`, so an id is there only once.
+
+A service has these keys:
 
 | Key | Meaning |
 |---|---|
