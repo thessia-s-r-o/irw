@@ -1,23 +1,73 @@
-# Cloud firewall lists
+# Cloud firewall
 
-Address lists of cloud services for the Tevura firewall. An application that may talk to a listed service gets a firewall rule for these addresses only.
+The catalogue of cloud services for the Tevura firewall. An application that may talk to a service gets a firewall rule for the addresses of that service only.
 
-A service belongs here only when its provider publishes no list that a program can read directly. Amazon S3 and Microsoft 365 are read from Amazon and Microsoft, and services such as Cloudflare R2 or Azure Storage are opened by the name of the account's server.
+`manifest.json` says where the addresses of each service come from:
 
-There is no list yet, and Tevura does not read this folder yet.
-
-## Files
-
-| File | What it is |
+| `source` | Where the addresses come from |
 |---|---|
-| `manifest.json` | All services, each with its version and the SHA-256 of its list |
-| `manifest.sig` | The signature of `manifest.json`. It comes with the first list |
-| `lists/<id>.json` | The addresses of one service |
-| `manifest.py` | Checks the lists and writes `manifest.json` |
+| `external` | The provider's own list, which Tevura reads directly from the provider |
+| `account` | No list. The service is opened by the name of the account's server |
+| `tevura` | A list in this folder, for services whose provider publishes no list that a program can read directly |
 
-## A list
+Tevura does not read this folder yet. `manifest.sig`, the signature of `manifest.json`, is added before it does. The signature is ML-DSA-87, made with a key that is never on GitHub.
 
-The addresses below are examples.
+## The manifest
+
+The entry `example-voice` is an example.
+
+```json
+{
+  "schema": 1,
+  "serial": 2,
+  "ttl": "24h",
+  "clouds": {
+    "aws-s3": {
+      "label": "Amazon S3",
+      "source": "external",
+      "format": "aws-ip-ranges",
+      "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
+      "issuers": ["amazon"],
+      "ttl": "1h",
+      "select": { "service": "S3" },
+      "ports": [{ "protocol": "tcp", "ports": "443" }]
+    },
+    "azure-storage": {
+      "label": "Azure Storage",
+      "source": "account",
+      "hosts": { "default": "{account}.blob.core.windows.net" },
+      "ports": [{ "protocol": "tcp", "ports": "443" }]
+    },
+    "example-voice": {
+      "label": "Example Voice",
+      "source": "tevura",
+      "format": "tevura-list",
+      "url": "https://raw.githubusercontent.com/thessia-s-r-o/tevura/main/cloud-firewall/lists/example-voice.json",
+      "version": 1,
+      "sha256": "…"
+    }
+  }
+}
+```
+
+`serial` grows with every change, so an older manifest cannot replace a newer one.
+
+`ttl` says how long a computer uses what it has before it asks again: minutes or hours, such as `30m`, `1h` or `24h`, from `5m` to `168h`. At the top it is for the manifest, in an entry for the provider's list. The copy is shared by all applications of the computer. When the server cannot be reached, Tevura goes on with the last copy it checked.
+
+| Key | Source | Meaning |
+|---|---|---|
+| `format` | `external`, `tevura` | How the file is read: `aws-ip-ranges`, `microsoft-365-endpoints` or `tevura-list` |
+| `issuers` | `external` | The certificate authorities the provider's server may have its certificate from |
+| `select` | `external` | The part of the list that belongs to the service: a `service` of Amazon, or the ids of `rows` of Microsoft 365 |
+| `ports` | `external`, `account` | The ports to open. Where the provider's list has ports too, only those in both are opened |
+| `hosts` | `account` | The server of an account, `default` and one for each jurisdiction the provider has |
+| `version`, `sha256` | `tevura` | The version of the list and the hash of its exact bytes |
+
+An official list has no hash here because the provider changes it at any time. A list of ours has no `ttl`: it is downloaded again when its hash in the manifest changes.
+
+## A list of ours
+
+One file for each service, `lists/<id>.json`. There is none yet. The addresses below are examples.
 
 ```json
 {
@@ -48,28 +98,6 @@ The addresses below are examples.
 
 A list is refused when it contains private, local or multicast addresses, or a range wider than /12 for IPv4 or /28 for IPv6.
 
-## The manifest
+## Proposing a change
 
-```json
-{
-  "schema": 1,
-  "serial": 2,
-  "clouds": {
-    "example-voice": {
-      "file": "lists/example-voice.json",
-      "version": 1,
-      "sha256": "…"
-    }
-  }
-}
-```
-
-`serial` grows with every change, so an older manifest cannot replace a newer one. The hashes are of the exact bytes of the files.
-
-## Changing a list
-
-1. Edit or add the file in `lists/`, raise its `version` and set `checked`.
-2. Run `python3 cloud-firewall/manifest.py write`. It needs Python 3.11 or newer and nothing else.
-3. Open a pull request with a link to the provider's page.
-
-Do not edit `manifest.json` by hand.
+Open a pull request with a link to the provider's page that states the change. We raise `serial` and sign the manifest before it is merged.

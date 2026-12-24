@@ -1,5 +1,140 @@
 {
   "schema": 1,
-  "serial": 1,
-  "clouds": {}
+  "serial": 2,
+  "ttl": "24h",
+  "clouds": {
+    "aws-s3": {
+      "label": "Amazon S3",
+      "source": "external",
+      "format": "aws-ip-ranges",
+      "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
+      "issuers": [
+        "amazon"
+      ],
+      "ttl": "1h",
+      "select": {
+        "service": "S3"
+      },
+      "ports": [
+        {
+          "protocol": "tcp",
+          "ports": "443"
+        }
+      ]
+    },
+    "azure-storage": {
+      "label": "Azure Storage",
+      "source": "account",
+      "hosts": {
+        "default": "{account}.blob.core.windows.net"
+      },
+      "ports": [
+        {
+          "protocol": "tcp",
+          "ports": "443"
+        }
+      ]
+    },
+    "cloudflare-r2": {
+      "label": "Cloudflare R2",
+      "source": "account",
+      "hosts": {
+        "default": "{account}.r2.cloudflarestorage.com",
+        "eu": "{account}.eu.r2.cloudflarestorage.com",
+        "us": "{account}.us.r2.cloudflarestorage.com",
+        "fedramp": "{account}.fedramp.r2.cloudflarestorage.com"
+      },
+      "ports": [
+        {
+          "protocol": "tcp",
+          "ports": "443"
+        }
+      ]
+    },
+    "microsoft-365-exchange": {
+      "label": "Exchange Online",
+      "source": "external",
+      "format": "microsoft-365-endpoints",
+      "url": "https://endpoints.office.com/endpoints/Worldwide",
+      "issuers": [
+        "digicert",
+        "microsoft"
+      ],
+      "ttl": "24h",
+      "select": {
+        "rows": [
+          1,
+          56
+        ]
+      },
+      "ports": [
+        {
+          "protocol": "tcp",
+          "ports": "443"
+        }
+      ]
+    },
+    "microsoft-365-exchange-mail": {
+      "label": "Exchange Online SMTP, IMAP and POP",
+      "source": "external",
+      "format": "microsoft-365-endpoints",
+      "url": "https://endpoints.office.com/endpoints/Worldwide",
+      "issuers": [
+        "digicert",
+        "microsoft"
+      ],
+      "ttl": "24h",
+      "select": {
+        "rows": [
+          2,
+          56
+        ]
+      },
+      "ports": [
+        {
+          "protocol": "tcp",
+          "ports": "443"
+        },
+        {
+          "protocol": "tcp",
+          "ports": "587"
+        },
+        {
+          "protocol": "tcp",
+          "ports": "993"
+        },
+        {
+          "protocol": "tcp",
+          "ports": "995"
+        },
+        {
+          "protocol": "tcp",
+          "ports": "143"
+        }
+      ]
+    },
+    "microsoft-365-sharepoint": {
+      "label": "SharePoint Online",
+      "source": "external",
+      "format": "microsoft-365-endpoints",
+      "url": "https://endpoints.office.com/endpoints/Worldwide",
+      "issuers": [
+        "digicert",
+        "microsoft"
+      ],
+      "ttl": "24h",
+      "select": {
+        "rows": [
+          31,
+          56
+        ]
+      },
+      "ports": [
+        {
+          "protocol": "tcp",
+          "ports": "443"
+        }
+      ]
+    }
+  }
 }
