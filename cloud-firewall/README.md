@@ -2,49 +2,88 @@
 
 The catalogue of cloud services for the Tevura firewall. An application that may talk to a service gets a firewall rule for the addresses of that service only.
 
-`manifest.json` says where the addresses of each service come from:
-
-| `source` | Where the addresses come from |
-|---|---|
-| `external` | The provider's own list, which Tevura reads directly from the provider |
-| `account` | No list. The service is opened by the name of the account's server |
-| `tevura` | A list in this folder, for services whose provider publishes no list that a program can read directly |
+`manifest.json` has two parts. `clouds` are the services and `lists` are the files with addresses that they use.
 
 Tevura does not read this folder yet. `manifest.sig`, the signature of `manifest.json`, is added before it does. The signature is ML-DSA-87, made with a key that is never on GitHub.
 
+## How a service is opened
+
+| In the entry | What the firewall opens |
+|---|---|
+| `hosts` | The addresses of the named servers |
+| `addresses` | The addresses that a list has for the service |
+| both | `hosts` unless the developer chooses otherwise, see [Without an account](#without-an-account) |
+
+A whole cloud is never offered. Anybody can rent a server in Amazon EC2 or in Azure, so a rule for all of it would limit nothing.
+
+### `{account}` and `{region}`
+
+A name of a server can have parts that this file cannot know. They are in braces, and Tevura fills them in from the Config of the application:
+
+| | What it is | Who fills it in |
+|---|---|---|
+| `{account}` | The customer's own part of the name, such as the name of a storage account | The customer, or the developer when the application always uses the same one |
+| `{region}` | One of `regions` in the entry | The same |
+
+An example with Azure Storage:
+
+1. The entry has `{account}.blob.core.windows.net`.
+2. The Config of the application has the address of the storage, `https://contoso.blob.core.windows.net`, which the application needs anyway. Tevura takes `contoso` from it, so nobody enters the account twice.
+3. The firewall opens `contoso.blob.core.windows.net` on port 443.
+
+A value is one part of the name and has no dot. The end of the name is always fixed here, so a value cannot lead to another domain.
+
+### Without an account
+
+Some applications do not know the account in advance, for example a tool that opens any storage the user enters. Where the entry has `addresses` beside `hosts`, the developer can choose any account instead of one.
+
+This opens more, and `opens` says how much:
+
+| `opens` | Who else can be reached |
+|---|---|
+| `service` | The other customers of the same service, in the chosen regions where the list has them |
+| `provider` | Everything the provider has at those addresses. For Cloudflare it is every website behind Cloudflare |
+
+A harmful program inside the application could then send data to an account of its own. Choose one account whenever the application knows it.
+
 ## The manifest
 
-The entry `example-voice` is an example.
+A part of it, `example-voice` is an example:
 
 ```json
 {
   "schema": 1,
-  "serial": 2,
+  "serial": 3,
   "ttl": "24h",
-  "clouds": {
-    "aws-s3": {
-      "label": "Amazon S3",
+  "lists": {
+    "amazon": {
       "source": "external",
       "format": "aws-ip-ranges",
       "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
       "issuers": ["amazon"],
-      "ttl": "1h",
-      "select": { "service": "S3" },
-      "ports": [{ "protocol": "tcp", "ports": "443" }]
-    },
-    "azure-storage": {
-      "label": "Azure Storage",
-      "source": "account",
-      "hosts": { "default": "{account}.blob.core.windows.net" },
-      "ports": [{ "protocol": "tcp", "ports": "443" }]
+      "ttl": "1h"
     },
     "example-voice": {
-      "label": "Example Voice",
       "source": "tevura",
       "format": "tevura-list",
       "url": "https://raw.githubusercontent.com/thessia-s-r-o/tevura/main/cloud-firewall/lists/example-voice.json",
       "version": 1,
       "sha256": "…"
+    }
+  },
+  "clouds": {
+    "aws-s3": {
+      "label": "Amazon S3",
+      "provider": "amazon",
+      "addresses": {"list": "amazon", "select": {"service": "S3"}, "opens": "service"},
+      "ports": [{"protocol": "tcp", "ports": "443"}]
+    },
+    "azure-storage": {
+      "label": "Azure Storage, blobs",
+      "provider": "azure",
+      "hosts": {"default": ["{account}.blob.core.windows.net"]},
+      "addresses": {"list": "azure", "select": {"tag": "Storage"}, "opens": "service"},
+      "ports": [{"protocol": "tcp", "ports": "443"}]
     }
   }
 }
@@ -52,22 +91,45 @@ The entry `example-voice` is an example.
 
 `serial` grows with every change, so an older manifest cannot replace a newer one.
 
-`ttl` says how long a computer uses what it has before it asks again: minutes or hours, such as `30m`, `1h` or `24h`, from `5m` to `168h`. At the top it is for the manifest, in an entry for the provider's list. The copy is shared by all applications of the computer. When the server cannot be reached, Tevura goes on with the last copy it checked.
+`ttl` says how long a computer uses what it has before it asks again: minutes or hours, such as `30m`, `1h` or `24h`, from `5m` to `168h`. At the top it is for the manifest, in a list for that list. The copy is shared by all applications of the computer. When the server cannot be reached, Tevura goes on with the last copy it checked.
+
+### `clouds`
+
+| Key | Meaning |
+|---|---|
+| `provider` | The section of the service in the toolbox |
+| `hosts` | The servers by place. `default` is the usual place, the others are jurisdictions or parts of the world that the provider keeps apart. Without `default` one has to be chosen |
+| `regions` | What `{region}` can be |
+| `addresses` | The `list`, the part of it to `select`, and what else it `opens` |
+| `ports` | The ports to open. Where the list has ports too, only those in both are opened |
+
+### `lists`
 
 | Key | Source | Meaning |
 |---|---|---|
-| `format` | `external`, `tevura` | How the file is read: `aws-ip-ranges`, `microsoft-365-endpoints` or `tevura-list` |
+| `source` | | `external` is the provider's own list, which Tevura reads directly from the provider. `tevura` is a list in this folder, for services whose provider publishes none that a program can read |
+| `format` | both | How the file is read, see below |
 | `issuers` | `external` | The certificate authorities the provider's server may have its certificate from |
-| `select` | `external` | The part of the list that belongs to the service: a `service` of Amazon, or the ids of `rows` of Microsoft 365 |
-| `ports` | `external`, `account` | The ports to open. Where the provider's list has ports too, only those in both are opened |
-| `hosts` | `account` | The server of an account, `default` and one for each jurisdiction the provider has |
+| `without` | `external` | A second file of Google, whose addresses are left out |
 | `version`, `sha256` | `tevura` | The version of the list and the hash of its exact bytes |
 
 An official list has no hash here because the provider changes it at any time. A list of ours has no `ttl`: it is downloaded again when its hash in the manifest changes.
 
+| `format` | What `select` chooses | Regions |
+|---|---|---|
+| `aws-ip-ranges` | A `service` of Amazon | Yes. Addresses that Amazon marks `GLOBAL` are a place of their own |
+| `azure-service-tags` | A service `tag` of Azure | Where the file has the tag by region, such as `Storage.WestEurope` |
+| `cloudflare-ips` | Nothing, the list has no parts | No |
+| `google-ip-ranges` | Nothing, Google does not say which service has which addresses | No |
+| `microsoft-365-endpoints` | The ids of `rows` | No |
+| `tevura-list` | Nothing, the file is for one service | Where the file has them |
+
+- **Azure** publishes a new file every week under a new name. `url` is therefore the page of the download. It has one link to `https://download.microsoft.com/download/…/ServiceTags_Public_<date>.json`, which Tevura follows. Both servers have to have a certificate from `issuers`.
+- **Google** publishes all its addresses in `url` and those of its customers' servers in `without`. The difference is what Google uses for its own services.
+
 ## A list of ours
 
-One file for each service, `lists/<id>.json`. There is none yet. The addresses below are examples.
+One file for each service, `lists/<id>.json`, with an entry of the same id in `lists` of the manifest. There is none yet. The addresses below are examples.
 
 ```json
 {
