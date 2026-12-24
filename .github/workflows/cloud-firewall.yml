@@ -23,6 +23,8 @@ jobs:
           git remote add origin "https://github.com/$GITHUB_REPOSITORY"
           git fetch -q --depth=1 origin "$GITHUB_SHA"
           git checkout -q --detach FETCH_HEAD
+          # The published manifest, which a change is compared with.
+          git fetch -q --depth=1 origin main:refs/remotes/origin/main
       - name: Test the check itself
         run: python3 -m unittest discover cloud-firewall
       - name: Check the lists and the manifest
