@@ -162,6 +162,22 @@ One file for each service, `lists/<id>.json`, with an entry of the same id in `l
 
 A list is refused when it contains private, local or multicast addresses, or a range wider than /12 for IPv4 or /28 for IPv6.
 
+## The signature
+
+`manifest.sig` signs the exact bytes of `manifest.json` with ML-DSA-87 and the context `cloud-firewall`. `keys/` has the public keys. A signature of either one is valid:
+
+| File | Key |
+|---|---|
+| `tevura-application-signing.pub` | The main key |
+| `tevura-application-signing-spare.pub` | The spare key, for when the main one is lost |
+
+The private keys are never on GitHub. To check the signature with OpenSSL 3.5 or newer:
+
+```bash
+openssl pkeyutl -verify -pubin -inkey keys/tevura-application-signing.pub \
+  -in manifest.json -sigfile manifest.sig -pkeyopt context-string:cloud-firewall
+```
+
 ## Proposing a change
 
 Open a pull request with a link to the provider's page that states the change. We raise `serial` and sign the manifest before it is merged.

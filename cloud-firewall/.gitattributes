@@ -1,3 +1,4 @@
 # Tevura checks the exact bytes of these files, so git must never change their line ends.
 *.json -text
 *.sig binary
+*.pub -text
