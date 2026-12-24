@@ -2,7 +2,7 @@
 
 The catalogue of cloud services for the Tevura firewall. An application that may talk to a service gets a firewall rule for the addresses of that service only.
 
-`manifest.json` has two parts. `clouds` are the services and `lists` are the files with addresses that they use.
+`manifest.json` has two parts. `clouds` are the services by provider and `lists` are the files with addresses that they use.
 
 Tevura does not read this folder yet. `manifest.sig`, the signature of `manifest.json`, is added before it does. The signature is ML-DSA-87, made with a key that is never on GitHub.
 
@@ -55,7 +55,7 @@ A part of it, `example-voice` is an example:
 ```json
 {
   "schema": 1,
-  "serial": 3,
+  "serial": 4,
   "ttl": "24h",
   "lists": {
     "amazon": {
@@ -74,18 +74,20 @@ A part of it, `example-voice` is an example:
     }
   },
   "clouds": {
-    "aws-s3": {
-      "label": "Amazon S3",
-      "provider": "amazon",
-      "addresses": {"list": "amazon", "select": {"service": "S3"}, "opens": "service"},
-      "ports": [{"protocol": "tcp", "ports": "443"}]
+    "amazon": {
+      "aws-s3": {
+        "label": "Amazon S3",
+        "addresses": {"list": "amazon", "select": {"service": "S3"}, "opens": "service"},
+        "ports": [{"protocol": "tcp", "ports": "443"}]
+      }
     },
-    "azure-storage": {
-      "label": "Azure Storage, blobs",
-      "provider": "azure",
-      "hosts": {"default": ["{account}.blob.core.windows.net"]},
-      "addresses": {"list": "azure", "select": {"tag": "Storage"}, "opens": "service"},
-      "ports": [{"protocol": "tcp", "ports": "443"}]
+    "azure": {
+      "azure-storage": {
+        "label": "Azure Storage, blobs",
+        "hosts": {"default": ["{account}.blob.core.windows.net"]},
+        "addresses": {"list": "azure", "select": {"tag": "Storage"}, "opens": "service"},
+        "ports": [{"protocol": "tcp", "ports": "443"}]
+      }
     }
   }
 }
@@ -97,9 +99,11 @@ A part of it, `example-voice` is an example:
 
 ### `clouds`
 
+The services by provider. An application names a service by its id alone, such as `aws-s3`, so an id is there only once.
+
 | Key | Meaning |
 |---|---|
-| `provider` | The section of the service in the toolbox |
+| `label` | The name of the service for people |
 | `hosts` | The servers by place. `default` is the usual place, the others are jurisdictions or parts of the world that the provider keeps apart. Without `default` one has to be chosen |
 | `regions` | What `{region}` can be |
 | `addresses` | The `list`, the part of it to `select`, and what else it `opens` |
