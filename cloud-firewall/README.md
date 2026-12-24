@@ -12,39 +12,41 @@ Tevura does not read this folder yet. `manifest.sig`, the signature of `manifest
 |---|---|
 | `hosts` | The addresses of the named servers |
 | `addresses` | The addresses that a list has for the service |
-| both | `hosts` unless the developer chooses otherwise, see [Without an account](#without-an-account) |
+| both | `hosts`, or `addresses` when the developer allows [any account](#who-chooses-the-account) |
 
 A whole cloud is never offered. Anybody can rent a server in Amazon EC2 or in Azure, so a rule for all of it would limit nothing.
 
 ### `{account}` and `{region}`
 
-A name of a server can have parts that this file cannot know. They are in braces, and Tevura fills them in from the Config of the application:
+A name of a server can have parts that this file cannot know. They are in braces, and Tevura fills them in:
 
-| | What it is | Who fills it in |
-|---|---|---|
-| `{account}` | The customer's own part of the name, such as the name of a storage account | The customer, or the developer when the application always uses the same one |
-| `{region}` | One of `regions` in the entry | The same |
+| | What it is |
+|---|---|
+| `{account}` | The part of the name that belongs to one customer of the provider, such as the name of a storage account |
+| `{region}` | One of `regions` in the entry |
 
-An example with Azure Storage:
-
-1. The entry has `{account}.blob.core.windows.net`.
-2. The Config of the application has the address of the storage, `https://contoso.blob.core.windows.net`, which the application needs anyway. Tevura takes `contoso` from it, so nobody enters the account twice.
-3. The firewall opens `contoso.blob.core.windows.net` on port 443.
+An example: the entry for Azure Storage has `{account}.blob.core.windows.net`. The application stores its files in the account `contoso`, so the firewall opens `contoso.blob.core.windows.net` on port 443.
 
 A value is one part of the name and has no dot. The end of the name is always fixed here, so a value cannot lead to another domain.
 
-### Without an account
+### Who chooses the account
 
-Some applications do not know the account in advance, for example a tool that opens any storage the user enters. Where the entry has `addresses` beside `hosts`, the developer can choose any account instead of one.
+The developer decides in the rule of the application:
 
-This opens more, and `opens` says how much:
+| | Who gives the account | What is opened |
+|---|---|---|
+| Managed | The developer, in the rule. The customer cannot change it | The server of that account |
+| Custom | The customer, in the Config of the application | The server of that account |
+| Any | Nobody | The `addresses` of the entry. Not every service has them |
+
+Any opens more, and `opens` says how much:
 
 | `opens` | Who else can be reached |
 |---|---|
 | `service` | The other customers of the same service, in the chosen regions where the list has them |
 | `provider` | Everything the provider has at those addresses. For Cloudflare it is every website behind Cloudflare |
 
-A harmful program inside the application could then send data to an account of its own. Choose one account whenever the application knows it.
+**Choose Managed** when all installations use your account, and **Custom** when every customer has their own. **Choose Any** only when users enter accounts nobody knows in advance, as in a tool for managing files in any storage, and limit it to regions where you can. With Any, a harmful program inside the application could send data to an account of its own.
 
 ## The manifest
 
