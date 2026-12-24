@@ -1,6 +1,7 @@
 {
   "schema": 1,
   "serial": 2,
+  "cache_hours": 24,
   "clouds": {
     "aws-s3": {
       "label": "Amazon S3",
@@ -10,6 +11,7 @@
       "issuers": [
         "amazon"
       ],
+      "cache_hours": 1,
       "select": {
         "service": "S3"
       },
@@ -58,6 +60,7 @@
         "digicert",
         "microsoft"
       ],
+      "cache_hours": 24,
       "select": {
         "rows": [
           1,
@@ -80,6 +83,7 @@
         "digicert",
         "microsoft"
       ],
+      "cache_hours": 24,
       "select": {
         "rows": [
           2,
@@ -118,6 +122,7 @@
         "digicert",
         "microsoft"
       ],
+      "cache_hours": 24,
       "select": {
         "rows": [
           31,

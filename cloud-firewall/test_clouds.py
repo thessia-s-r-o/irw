@@ -38,6 +38,10 @@ class Clouds(unittest.TestCase):
         for issuers in ([], ["nobody"], "amazon"):
             self.refused("not authorities", "aws-s3", issuers=issuers)
 
+    def test_a_cache_that_never_or_always_expires_is_refused(self) -> None:
+        for hours in (0, 169, 1.5, "24", None):
+            self.refused("cache_hours", "aws-s3", cache_hours=hours)
+
     def test_a_host_without_the_account_is_refused(self) -> None:
         for host in ("r2.cloudflarestorage.com", "{account}.com", "x.{account}.example.com"):
             self.refused("hosts", "cloudflare-r2", hosts={"default": host})

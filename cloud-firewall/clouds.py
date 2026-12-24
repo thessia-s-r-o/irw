@@ -13,6 +13,7 @@ ISSUERS = {
     "actalis", "amazon", "certum", "digicert", "globalsign", "godaddy", "google", "harica",
     "identrust", "letsencrypt", "microsoft", "sectigo", "sslcom",
 }  # fmt: skip
+CACHE_HOURS_MAX = 7 * 24
 HOST = re.compile(r"\{account\}(\.[a-z0-9]([a-z0-9-]*[a-z0-9])?){2,}")
 
 
@@ -36,13 +37,20 @@ def check_cloud(name: str, cloud: object) -> None:
 
 def check_external(_: str, cloud: dict) -> None:
     """The provider's own list, read directly from the provider."""
-    expect_keys(cloud, {"label", "source", "format", "url", "issuers", "select", "ports"})
+    keys = {"label", "source", "format", "url", "issuers", "cache_hours", "select", "ports"}
+    expect_keys(cloud, keys)
     check_select(cloud["format"], cloud["select"])
     check_url(cloud["url"])
     issuers = cloud["issuers"]
     if not isinstance(issuers, list) or not issuers or not set(map(str, issuers)) <= ISSUERS:
         raise Refused(f"issuers: not authorities Tevura knows: {issuers!r}")
+    check_cache_hours(cloud["cache_hours"])
     check_ports(cloud["ports"])
+
+
+def check_cache_hours(hours: object) -> None:
+    if not is_count(hours) or hours > CACHE_HOURS_MAX:
+        raise Refused(f"cache_hours: expected 1 to {CACHE_HOURS_MAX}: {hours!r}")
 
 
 def check_select(form: object, select: object) -> None:
@@ -54,7 +62,9 @@ def check_select(form: object, select: object) -> None:
             raise Refused("select: expected one service of Amazon other than AMAZON and EC2")
     elif form == "microsoft-365-endpoints":
         rows = select.get("rows") if isinstance(select, dict) else None
-        if not isinstance(rows, list) or len(select) != 1 or not rows or not all(map(is_count, rows)):
+        if not isinstance(rows, list) or not rows or not all(map(is_count, rows)):
+            raise Refused("select: expected the ids of rows")
+        if len(select) != 1:
             raise Refused("select: expected the ids of rows")
     else:
         raise Refused(f"unknown format: {form!r}")
