@@ -4,7 +4,7 @@ The catalogue of cloud services for the Tevura firewall. An application that may
 
 `manifest.json` has two parts. `clouds` are the services by provider and `lists` are the files with addresses that they use.
 
-Tevura does not read this folder yet. `manifest.sig`, the signature of `manifest.json`, is added before it does. The signature is ML-DSA-87, made with a key that is never on GitHub.
+Tevura does not read this folder yet. `manifest.sig`, the signature of `manifest.json`, is added before it does.
 
 ## How a service is opened
 
